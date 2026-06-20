@@ -1,0 +1,6 @@
+{
+  "name": "Notion Landing Page",
+  "description": "A clean, minimal pitch deck style landing page and interactive product demo based on Notion's original 2013 business plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

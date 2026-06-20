@@ -512,15 +512,15 @@ export default function ProductDemo() {
         <span className="font-sans text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
           {t.demoEyebrow}
         </span>
-        <h2 className="font-sans text-3xl md:text-5xl font-extrabold tracking-tight text-[#FF6B52] leading-tight mb-2">
+        <h2 className="font-sans text-3xl md:text-5xl font-extrabold tracking-tight text-[#FF6B52] max-w-4xl leading-tight">
           {t.demoTitle}
         </h2>
-        <p className="font-sans text-sm text-[#B5B5B5] max-w-xl font-light mb-8">
+        <p className="font-sans text-sm text-[#B5B5B5] mt-4 max-w-xl font-light">
           {t.demoSub}
         </p>
 
         {/* Tab Controls to toggle Demo modes */}
-        <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div className="flex flex-wrap items-center justify-between gap-3 mt-8 mb-8">
           <div className="flex bg-gray-50 p-1 border border-gray-200 rounded-lg">
             <button
               id="btn-automatic"
@@ -627,7 +627,7 @@ export default function ProductDemo() {
         </div>
 
         {/* Main 16:9 Aspect Frame */}
-        <div id="demo-frame" className="relative md:aspect-[16/10] lg:aspect-[16/9.5] max-w-5xl mx-auto w-full bg-[#FCFCFC] border border-gray-200 rounded-lg overflow-hidden flex flex-col justify-between shadow-[0_12px_40px_rgba(0,0,0,0.05)] border-solid">
+        <div id="demo-frame" className="relative shrink-0 h-[56svh] max-h-[620px] max-w-5xl mx-auto w-full bg-[#FCFCFC] border border-gray-200 rounded-lg overflow-hidden flex flex-col shadow-[0_12px_40px_rgba(0,0,0,0.05)] border-solid">
           
           {/* Top Window Bar */}
           <div className="bg-[#F3F3F3] border-b border-gray-200 px-4 py-2.5 flex items-center justify-between">
@@ -650,10 +650,10 @@ export default function ProductDemo() {
           </div>
 
           {/* Sub Workspace Split Design */}
-          <div className="flex-1 grid grid-cols-1 md:grid-cols-12 overflow-hidden bg-white min-h-[420px]">
+          <div className="flex-1 grid grid-cols-1 md:grid-cols-12 overflow-hidden bg-white min-h-0">
             
             {/* Sidebar Folder Directory list */}
-            <div className="md:col-span-3 border-r border-[#EEEEEE] bg-[#FAFAFA] p-4 font-sans text-[10px] space-y-6 hidden md:block select-none">
+            <div className="md:col-span-3 border-r border-[#EEEEEE] bg-[#FAFAFA] p-3 font-sans text-[10px] space-y-4 hidden md:block select-none min-h-0 overflow-y-auto hide-scrollbar">
               <div>
                 <span className="font-bold text-[#999999] tracking-wider block mb-2 uppercase">{t.myInformation}</span>
                 <div className="space-y-1">
@@ -914,7 +914,7 @@ export default function ProductDemo() {
             </div>
 
             {/* Document Content Canvas Area (Col span 9) */}
-            <div className="md:col-span-9 p-6 md:p-10 h-full overflow-y-auto relative flex flex-col justify-between bg-white">
+            <div className="md:col-span-9 min-h-0 overflow-y-auto hide-scrollbar p-5 md:p-6 relative flex flex-col bg-white">
               
               {/* VIEW 1: Document Spec View */}
               {currentFile === "doc" && (
@@ -1292,11 +1292,11 @@ export default function ProductDemo() {
 
               {/* VIEW 2: Relational Database Grid View */}
               {currentFile === "db" && (
-                <div className="w-full space-y-4">
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-gray-100 pb-3">
+                <div className="w-full space-y-3">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-gray-100 pb-2 shrink-0">
                     <div>
-                      <h3 className="font-sans text-xl md:text-2xl font-bold text-black flex items-center gap-2">
-                        <Database className="w-5 h-5 text-[#FF6B52]" />
+                      <h3 className="font-sans text-lg md:text-xl font-bold text-black flex items-center gap-2">
+                        <Database className="w-4 h-4 text-[#FF6B52]" />
                         <span>{language === "zh" ? "客户战略总表 (L2 Grid)" : "Client Database Ledger (L2 Grid)"}</span>
                       </h3>
                       <p className="text-[10px] font-sans text-[#999999] mt-0.5">
@@ -1310,18 +1310,18 @@ export default function ProductDemo() {
                     <table className="w-full text-left border-collapse font-sans text-xs">
                       <thead>
                         <tr className="bg-[#FAFAFA] border-b border-gray-200 font-sans text-[10px] text-gray-500 uppercase">
-                          <th className="p-3 font-semibold">{language === "zh" ? "客户全称" : "Name"}</th>
-                          <th className="p-3 font-semibold">{language === "zh" ? "签约状态" : "Status"}</th>
-                          <th className="p-3 font-semibold text-right">{language === "zh" ? "专项预算" : "Budget"}</th>
-                          <th className="p-3 font-semibold">{language === "zh" ? "主负责人" : "Manager"}</th>
-                          {activeTab === "manual" && <th className="p-3 text-center"></th>}
+                          <th className="p-2 font-semibold">{language === "zh" ? "客户全称" : "Name"}</th>
+                          <th className="p-2 font-semibold">{language === "zh" ? "签约状态" : "Status"}</th>
+                          <th className="p-2 font-semibold text-right">{language === "zh" ? "专项预算" : "Budget"}</th>
+                          <th className="p-2 font-semibold">{language === "zh" ? "主负责人" : "Manager"}</th>
+                          {activeTab === "manual" && <th className="p-2 text-center"></th>}
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-gray-100">
                         {dbRows.map((row) => (
                           <tr key={row.id} className="hover:bg-gray-50/50 transition-colors">
                             {/* Name cell */}
-                            <td className="p-3">
+                            <td className="p-2">
                               {activeTab === "automatic" ? (
                                 <span className="font-medium text-black">{row.name}</span>
                               ) : (
@@ -1336,7 +1336,7 @@ export default function ProductDemo() {
                             </td>
 
                             {/* Status cell with dropdown option */}
-                            <td className="p-3">
+                            <td className="p-2">
                               {activeTab === "automatic" ? (
                                 <span className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-medium font-sans ${
                                   row.status === "Active" ? "bg-green-50 text-green-700" :
@@ -1365,7 +1365,7 @@ export default function ProductDemo() {
                             </td>
 
                             {/* Budget cell with number parsing */}
-                            <td className="p-3 text-right">
+                            <td className="p-2 text-right">
                               {activeTab === "automatic" ? (
                                 <span className="font-sans font-bold text-gray-900">${row.budget.toLocaleString()}</span>
                               ) : (
@@ -1383,7 +1383,7 @@ export default function ProductDemo() {
                             </td>
 
                             {/* Owner cell */}
-                            <td className="p-3">
+                            <td className="p-2">
                               <div className="flex items-center gap-1.5">
                                 <div className="w-4 h-4 rounded-full bg-[#FF6B52]/10 text-[#FF6B52] flex items-center justify-center font-sans text-[8px] font-bold uppercase">
                                   {row.owner.slice(0, 2).replace(/\s/g, "")}
@@ -1404,7 +1404,7 @@ export default function ProductDemo() {
 
                             {/* Delete column in manual style */}
                             {activeTab === "manual" && (
-                              <td className="p-3 text-center">
+                              <td className="p-2 text-center">
                                 <button
                                   onClick={() => deleteDbRow(row.id)}
                                   className="text-gray-300 hover:text-red-500 p-1 transition-colors"
@@ -1419,12 +1419,12 @@ export default function ProductDemo() {
 
                         {/* Totals Formula Row */}
                         <tr className="bg-gray-50/70 border-t border-gray-200 font-sans text-[11px] font-bold">
-                          <td className="p-3 text-gray-500 uppercase">{language === "zh" ? "📊 自动统计总和 (Formula)" : "📊 Formula Sum total"}</td>
+                          <td className="p-2 text-gray-500 uppercase">{language === "zh" ? "📊 自动统计总和 (Formula)" : "📊 Formula Sum total"}</td>
                           <td></td>
-                          <td className="p-3 text-right text-[#FF6B52] font-semibold text-xs border-r border-transparent">
+                          <td className="p-2 text-right text-[#FF6B52] font-semibold text-xs border-r border-transparent">
                             ${totalBudget.toLocaleString()}
                           </td>
-                          <td className="p-3 text-[10px] text-gray-400 font-light italic">
+                          <td className="p-2 text-[10px] text-gray-400 font-light italic">
                             {language === "zh" ? "动态联动求和" : "live reactivity"}
                           </td>
                           {activeTab === "manual" && <td></td>}
@@ -1440,7 +1440,8 @@ export default function ProductDemo() {
                   )}
 
                   {/* Add Customer Dynamic Form */}
-                  <div className="mt-4 pt-4 border-t border-gray-150 space-y-3">
+                  {activeTab === "manual" && (
+                  <div className="mt-3 pt-3 border-t border-gray-150 space-y-2">
                     {!showAddClientForm ? (
                       <button
                         type="button"
@@ -1550,6 +1551,7 @@ export default function ProductDemo() {
                       </div>
                     )}
                   </div>
+                  )}
                 </div>
               )}
 
@@ -2671,7 +2673,7 @@ export default function ProductDemo() {
         </div>
 
         {/* Captions */}
-        <p id="demo-caption" className="font-serif italic text-xs md:text-sm text-center text-gray-500 max-w-3xl mx-auto mt-6 leading-relaxed select-none">
+        <p id="demo-caption" className="font-serif italic text-xs md:text-sm text-center text-gray-500 max-w-3xl mx-auto mt-4 leading-relaxed select-none">
           {t.demoCaption}
         </p>
 

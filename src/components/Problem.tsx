@@ -56,8 +56,7 @@ export default function Problem() {
   ];
 
   return (
-    <section id="problem" className="slide-section py-24 px-6 md:px-16 lg:px-24 bg-white border-t border-gray-100 flex flex-col justify-between">
-      {/* Slide Eyebrow Headers styling matches a clean slide deck */}
+    <section id="problem" className="slide-section py-24 px-6 md:px-16 lg:px-24 bg-white border-t border-gray-100 flex flex-col justify-center">
       <div className="w-full max-w-6xl mx-auto">
         <span className="font-sans text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
           {t.problemEyebrow}
@@ -65,14 +64,13 @@ export default function Problem() {
         <h2 className="font-sans text-3xl md:text-5xl font-extrabold tracking-tight text-[#FF6B52] max-w-4xl leading-tight">
           {t.problemTitle}
         </h2>
-        
-        <p className="font-serif italic text-xl md:text-2xl text-gray-500 mt-6 max-w-3xl font-light">
+
+        <p className="font-serif italic text-xl md:text-2xl text-gray-500 mt-4 max-w-3xl font-light">
           {t.problemQuote}
         </p>
-      </div>
 
-      {/* Main Core View: Sighed Applications and Workflow interactive comparative demonstration */}
-      <div className="max-w-6xl mx-auto w-full my-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        {/* Main Core View: Sighed Applications and Workflow interactive comparative demonstration */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mt-16 items-center">
         {/* Left Column: Interactive Diagram or Workspace Pain point simulator */}
         <div className="lg:col-span-7 space-y-6">
           <div className="flex bg-gray-50 p-1 border border-gray-200 inline-flex rounded-[4px] select-none mb-4 animate-fade-in">
@@ -237,6 +235,7 @@ export default function Problem() {
               </div>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>

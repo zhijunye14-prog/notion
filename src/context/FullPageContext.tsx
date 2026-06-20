@@ -36,6 +36,7 @@ export function useFullPageScroll() {
 const TRANSITION_MS = 650;
 const WHEEL_THRESHOLD = 40;
 const SWIPE_THRESHOLD = 60;
+const PAGE_ZOOM = 0.9;
 
 export function FullPageScroll({ children }: { children: React.ReactNode }) {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -136,7 +137,7 @@ export function FullPageScroll({ children }: { children: React.ReactNode }) {
       <div id="page-scroll" className="fixed inset-0 overflow-hidden">
         <div
           className="will-change-transform transition-transform duration-[650ms] ease-[cubic-bezier(0.65,0,0.35,1)]"
-          style={{ transform: `translateY(-${currentIndex * 100}svh)` }}
+          style={{ transform: `translateY(calc(-${currentIndex} * 100svh / ${PAGE_ZOOM}))` }}
         >
           {children}
         </div>

@@ -10,8 +10,12 @@
   --color-gray-dark: #B5B5B5;
 }
 
+:root {
+  --page-zoom: 0.9;
+}
+
 html {
-  zoom: 0.9;
+  zoom: var(--page-zoom);
 }
 
 html,
@@ -31,7 +35,7 @@ body,
 }
 
 .slide-section {
-  height: 100svh;
+  height: calc(100svh / var(--page-zoom));
   flex-shrink: 0;
   overflow: hidden;
 }

@@ -10,6 +10,10 @@
   --color-gray-dark: #B5B5B5;
 }
 
+html {
+  zoom: 0.9;
+}
+
 html,
 body,
 #root {

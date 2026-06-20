@@ -4,6 +4,7 @@
  */
 
 import React from "react";
+import { FullPageScroll } from "./context/FullPageContext";
 import { LanguageProvider } from "./context/LanguageContext";
 import Hero from "./components/Hero";
 import Problem from "./components/Problem";
@@ -22,11 +23,7 @@ export default function App() {
           <div className="h-full bg-[#FF6B52] transition-all duration-300" style={{ width: "100%" }}></div>
         </div>
 
-        {/* Full-page snap scroll container */}
-        <div
-          id="page-scroll"
-          className="fixed inset-0 overflow-y-auto snap-y snap-mandatory scroll-smooth hide-scrollbar"
-        >
+        <FullPageScroll>
           <Hero />
           <Problem />
           <SolutionDiagram />
@@ -34,7 +31,7 @@ export default function App() {
           <MarketStats />
           <ProcessWorkflows />
           <BetaCTA />
-        </div>
+        </FullPageScroll>
       </div>
     </LanguageProvider>
   );

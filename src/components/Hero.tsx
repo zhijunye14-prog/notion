@@ -1,10 +1,12 @@
 import React from "react";
 import { ArrowDown, Mail, Phone, Calendar, Globe } from "lucide-react";
+import { useFullPageScroll } from "../context/FullPageContext";
 import { useLanguage } from "../context/LanguageContext";
+import handAxeImg from "../assets/images/hand_axe_illustration_1781954011297.jpg";
 
 export default function Hero() {
   const { language, setLanguage, t } = useLanguage();
-  const handAxeSrc = "/src/assets/images/hand_axe_illustration_1781954011297.jpg";
+  const { goToSection } = useFullPageScroll();
 
   return (
     <section id="hero" className="slide-section flex flex-col justify-between pt-8 pb-16 px-6 md:px-16 lg:px-24 bg-white select-none">
@@ -61,7 +63,7 @@ export default function Hero() {
             <div className="absolute bottom-0 right-0 w-3 h-3 border-b border-r border-gray-300"></div>
             
             <img
-              src={handAxeSrc}
+              src={handAxeImg}
               alt="Stone Tool - Knapped Flint Hand Axe Sketch"
               referrerPolicy="no-referrer"
               className="w-full h-full object-contain filter grayscale select-none transition-transform duration-700 group-hover:scale-105"
@@ -104,7 +106,7 @@ export default function Hero() {
       <div className="flex flex-col sm:flex-row justify-between items-center gap-4 max-w-6xl mx-auto w-full pt-6 border-t border-gray-50 text-[11px] font-mono text-[#B5B5B5] tracking-wide">
         <span className="text-[#FF6B52] font-semibold animate-pulse">{t.scrollDown}</span>
         <button 
-          onClick={() => document.getElementById("problem")?.scrollIntoView({ behavior: "smooth" })}
+          onClick={() => goToSection("problem")}
           className="group flex items-center gap-1.5 hover:text-[#FF6B52] transition-colors cursor-pointer"
         >
           <span>{t.problemBtn}</span>

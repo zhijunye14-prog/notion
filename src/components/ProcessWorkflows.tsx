@@ -1,9 +1,11 @@
 import React, { useState } from "react";
 import { ArrowRight, MoveUpRight, HelpCircle, GitCommit, Target, RefreshCw } from "lucide-react";
+import { useFullPageScroll } from "../context/FullPageContext";
 import { useLanguage } from "../context/LanguageContext";
 
 export default function ProcessWorkflows() {
   const { language, t } = useLanguage();
+  const { goToSection } = useFullPageScroll();
   const [workflowTab, setWorkflowTab] = useState<"design" | "economy" | "roadmap">("design");
 
   return (
@@ -260,7 +262,7 @@ export default function ProcessWorkflows() {
                   <span>{t.buildingToward}</span>
                 </div>
                 <button
-                  onClick={() => document.getElementById("cta")?.scrollIntoView({ behavior: "smooth" })}
+                  onClick={() => goToSection("cta")}
                   className="text-black font-semibold hover:text-[#FF6B52] transition-colors flex items-center gap-1 hover:underline cursor-pointer"
                 >
                   <span>{t.requestBetaInvite}</span>

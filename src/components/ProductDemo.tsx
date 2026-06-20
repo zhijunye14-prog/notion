@@ -509,7 +509,7 @@ export default function ProductDemo() {
   return (
     <section id="demo" className="slide-section py-24 px-6 md:px-16 lg:px-24 bg-white border-t border-gray-100 flex flex-col justify-center select-none">
       <div className="w-full max-w-6xl mx-auto">
-        <span className="font-mono text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
+        <span className="font-sans text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
           {t.demoEyebrow}
         </span>
         <h2 className="font-sans text-3xl md:text-5xl font-extrabold tracking-tight text-[#FF6B52] leading-tight mb-2">
@@ -525,7 +525,7 @@ export default function ProductDemo() {
             <button
               id="btn-automatic"
               onClick={() => { setActiveTab("automatic"); resetDemo(); }}
-              className={`px-4 py-2 font-mono text-xs cursor-pointer rounded-md transition-all ${
+              className={`px-4 py-2 font-sans text-xs cursor-pointer rounded-md transition-all ${
                 activeTab === "automatic"
                   ? "bg-white text-black font-semibold shadow-sm"
                   : "text-[#B5B5B5] hover:text-black"
@@ -536,7 +536,7 @@ export default function ProductDemo() {
             <button
               id="btn-manual"
               onClick={() => { setActiveTab("manual"); resetDemo(); }}
-              className={`px-4 py-2 font-mono text-xs cursor-pointer rounded-md transition-all ${
+              className={`px-4 py-2 font-sans text-xs cursor-pointer rounded-md transition-all ${
                 activeTab === "manual"
                   ? "bg-[#FF6B52]/10 text-[#FF6B52] font-semibold"
                   : "text-[#B5B5B5] hover:text-black"
@@ -553,7 +553,7 @@ export default function ProductDemo() {
                 <button
                   onClick={runMovie}
                   disabled={isPlaying}
-                  className="font-mono text-xs cursor-pointer bg-[#FF6B52] text-white px-5 py-2 hover:bg-[#ff5538] transition-colors flex items-center gap-2 font-bold disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="font-sans text-xs cursor-pointer bg-[#FF6B52] text-white px-5 py-2 hover:bg-[#ff5538] transition-colors flex items-center gap-2 font-bold disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   <Play className="w-3.5 h-3.5 fill-current" />
                   <span>{t.runMovie}</span>
@@ -561,7 +561,7 @@ export default function ProductDemo() {
 
                 <button
                   onClick={resetDemo}
-                  className="font-mono text-xs cursor-pointer border border-gray-200 px-4 py-2 hover:border-black transition-colors flex items-center gap-2"
+                  className="font-sans text-xs cursor-pointer border border-gray-200 px-4 py-2 hover:border-black transition-colors flex items-center gap-2"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
                   <span>{t.reset}</span>
@@ -577,7 +577,7 @@ export default function ProductDemo() {
                     <select 
                       value={newBlockType} 
                       onChange={(e) => setNewBlockType(e.target.value as any)}
-                      className="text-xs font-mono bg-white border border-gray-200 rounded px-2 py-1 outline-none cursor-pointer"
+                      className="text-xs font-sans bg-white border border-gray-200 rounded px-2 py-1 outline-none cursor-pointer"
                     >
                       <option value="text">Paragraph Block</option>
                       <option value="header">Subheading Header</option>
@@ -585,7 +585,7 @@ export default function ProductDemo() {
                     </select>
                     <button
                       onClick={handleAddCustomBlock}
-                      className="font-mono text-xs cursor-pointer bg-[#FF6B52] text-white px-3 py-1 hover:bg-[#ff5538] transition-colors flex items-center gap-1.5 font-bold"
+                      className="font-sans text-xs cursor-pointer bg-[#FF6B52] text-white px-3 py-1 hover:bg-[#ff5538] transition-colors flex items-center gap-1.5 font-bold"
                     >
                       <Plus className="w-3 h-3" />
                       <span>{t.customBlockBtn}</span>
@@ -596,7 +596,7 @@ export default function ProductDemo() {
                 {currentFile === "db" && (
                   <button
                     onClick={addManualDbRow}
-                    className="font-mono text-xs cursor-pointer bg-[#FF6B52] text-white px-4 py-2 hover:bg-[#ff5538] transition-colors flex items-center gap-1.5 font-bold"
+                    className="font-sans text-xs cursor-pointer bg-[#FF6B52] text-white px-4 py-2 hover:bg-[#ff5538] transition-colors flex items-center gap-1.5 font-bold"
                   >
                     <PlusCircle className="w-4 h-4" />
                     <span>{language === "zh" ? "+ 新增数据行" : "+ Add Database Row"}</span>
@@ -604,20 +604,20 @@ export default function ProductDemo() {
                 )}
 
                 {currentFile === "flow" && (
-                  <span className="text-xs font-mono text-[#B5B5B5] italic">
+                  <span className="text-xs font-sans text-[#B5B5B5] italic">
                     {language === "zh" ? "可在下方输入框实时发布协作气泡" : "Type below to append conversation cells"}
                   </span>
                 )}
 
                 {currentFile === "market" && (
-                  <span className="text-xs font-mono text-[#B5B5B5] italic">
+                  <span className="text-xs font-sans text-[#B5B5B5] italic">
                     {language === "zh" ? "可自由切换下方的模版选项卡进行完整联动" : "Toggle and interact with live templates seamlessly below"}
                   </span>
                 )}
 
                 <button
                   onClick={resetDemo}
-                  className="font-mono text-xs cursor-pointer border border-gray-200 px-4 py-2 hover:border-black transition-colors"
+                  className="font-sans text-xs cursor-pointer border border-gray-200 px-4 py-2 hover:border-black transition-colors"
                 >
                   {t.resetCanvas}
                 </button>
@@ -637,13 +637,13 @@ export default function ProductDemo() {
               <div className="w-3 h-3 rounded-full bg-green-400"></div>
             </div>
             
-            <div className="bg-white border border-gray-200 text-[#777777] font-mono text-[10px] py-1 px-8 rounded flex items-center gap-1.5 w-1/2 justify-center select-none shadow-[inset_0_1px_2px_rgba(0,0,0,0.01)]">
+            <div className="bg-white border border-gray-200 text-[#777777] font-sans text-[10px] py-1 px-8 rounded flex items-center gap-1.5 w-1/2 justify-center select-none shadow-[inset_0_1px_2px_rgba(0,0,0,0.01)]">
               <span className="truncate">
                 notion.so/workspace/{currentFile === "doc" ? "doc-specifications" : currentFile === "db" ? "client-database" : currentFile === "flow" ? "collaborative-workflow" : "app-market-templates"}
               </span>
             </div>
 
-            <div className="flex items-center gap-2 font-mono text-[9px] text-[#B5B5B5] uppercase tracking-wider font-semibold">
+            <div className="flex items-center gap-2 font-sans text-[9px] text-[#B5B5B5] uppercase tracking-wider font-semibold">
               <span className="hidden sm:inline">{t.userWorkspace}</span>
               <Sparkles className="w-3.5 h-3.5 text-[#FF6B52]" />
             </div>
@@ -653,7 +653,7 @@ export default function ProductDemo() {
           <div className="flex-1 grid grid-cols-1 md:grid-cols-12 overflow-hidden bg-white min-h-[420px]">
             
             {/* Sidebar Folder Directory list */}
-            <div className="md:col-span-3 border-r border-[#EEEEEE] bg-[#FAFAFA] p-4 font-mono text-[10px] space-y-6 hidden md:block select-none">
+            <div className="md:col-span-3 border-r border-[#EEEEEE] bg-[#FAFAFA] p-4 font-sans text-[10px] space-y-6 hidden md:block select-none">
               <div>
                 <span className="font-bold text-[#999999] tracking-wider block mb-2 uppercase">{t.myInformation}</span>
                 <div className="space-y-1">
@@ -779,7 +779,7 @@ export default function ProductDemo() {
                         if (!isPlaying) setShowAddSidebarPageForm(true);
                       }}
                       disabled={isPlaying}
-                      className="w-full flex items-center gap-2 px-2.5 py-1.5 text-left rounded border border-dashed border-gray-300 text-gray-400 hover:border-gray-400 hover:text-gray-600 cursor-pointer text-[9.5px] font-mono transition-colors mt-2"
+                      className="w-full flex items-center gap-2 px-2.5 py-1.5 text-left rounded border border-dashed border-gray-300 text-gray-400 hover:border-gray-400 hover:text-gray-600 cursor-pointer text-[9.5px] font-sans transition-colors mt-2"
                     >
                       <Plus className="w-3 h-3" />
                       <span>{language === "zh" ? "+ 新建无代码页面" : "+ Create Custom Page"}</span>
@@ -1023,7 +1023,7 @@ export default function ProductDemo() {
                     ))}
                     
                     {items.length === 0 && (
-                      <p className="font-mono text-xs text-gray-300 italic pt-6">
+                      <p className="font-sans text-xs text-gray-300 italic pt-6">
                         {language === "zh" ? "暂无文档内容，点击右上方 [+ 新增富文本组件] 创建您的模块。" : "No Blocks found. Use block inserter above to build content."}
                       </p>
                     )}
@@ -1045,7 +1045,7 @@ export default function ProductDemo() {
                           <select
                             value={newBlockType}
                             onChange={(e) => setNewBlockType(e.target.value as any)}
-                            className="text-xs font-mono bg-white border border-gray-200 rounded px-2 py-2 outline-none cursor-pointer"
+                            className="text-xs font-sans bg-white border border-gray-200 rounded px-2 py-2 outline-none cursor-pointer"
                           >
                             <option value="text">{language === "zh" ? "正文 Paragraph" : "Paragraph"}</option>
                             <option value="header">{language === "zh" ? "子标题 Heading" : "Heading"}</option>
@@ -1101,7 +1101,7 @@ export default function ProductDemo() {
                           />
                         )}
                       </div>
-                      <p className="text-[9px] font-mono text-gray-400">
+                      <p className="text-[9px] font-sans text-gray-400">
                         {language === "zh" ? `无代码集成页面 • ID: ${activePage.id}` : `No-Code Custom Page • ID: ${activePage.id}`}
                       </p>
                     </div>
@@ -1120,7 +1120,7 @@ export default function ProductDemo() {
                               } : p));
                               setDemoLog(language === "zh" ? "在自定义页面插入了标头组件。" : "Inserted Subheading block.");
                             }}
-                            className="text-[9px] font-mono bg-white border border-gray-200 hover:border-black px-2 py-0.5 rounded cursor-pointer transition-colors"
+                            className="text-[9px] font-sans bg-white border border-gray-200 hover:border-black px-2 py-0.5 rounded cursor-pointer transition-colors"
                           >
                             + Header
                           </button>
@@ -1133,7 +1133,7 @@ export default function ProductDemo() {
                               } : p));
                               setDemoLog(language === "zh" ? "在自定义页面插入了文字段落块。" : "Inserted Paragraph block.");
                             }}
-                            className="text-[9px] font-mono bg-white border border-gray-200 hover:border-black px-2 py-0.5 rounded cursor-pointer transition-colors"
+                            className="text-[9px] font-sans bg-white border border-gray-200 hover:border-black px-2 py-0.5 rounded cursor-pointer transition-colors"
                           >
                             + Text
                           </button>
@@ -1146,7 +1146,7 @@ export default function ProductDemo() {
                               } : p));
                               setDemoLog(language === "zh" ? "在自定义页面插入了复选打勾项。" : "Inserted Checkbox block.");
                             }}
-                            className="text-[9px] font-mono bg-white border border-gray-200 hover:border-black px-2 py-0.5 rounded cursor-pointer transition-colors"
+                            className="text-[9px] font-sans bg-white border border-gray-200 hover:border-black px-2 py-0.5 rounded cursor-pointer transition-colors"
                           >
                             + Checklist
                           </button>
@@ -1299,7 +1299,7 @@ export default function ProductDemo() {
                         <Database className="w-5 h-5 text-[#FF6B52]" />
                         <span>{language === "zh" ? "客户战略总表 (L2 Grid)" : "Client Database Ledger (L2 Grid)"}</span>
                       </h3>
-                      <p className="text-[10px] font-mono text-[#999999] mt-0.5">
+                      <p className="text-[10px] font-sans text-[#999999] mt-0.5">
                         {language === "zh" ? "包含内置计算求和的高性能软件行，每个数据卡片对应一位核心客户" : "Relational tables showing interactive cells, status dots, and live formula sum rows."}
                       </p>
                     </div>
@@ -1309,7 +1309,7 @@ export default function ProductDemo() {
                   <div className="overflow-x-auto border border-gray-200 rounded">
                     <table className="w-full text-left border-collapse font-sans text-xs">
                       <thead>
-                        <tr className="bg-[#FAFAFA] border-b border-gray-200 font-mono text-[10px] text-gray-500 uppercase">
+                        <tr className="bg-[#FAFAFA] border-b border-gray-200 font-sans text-[10px] text-gray-500 uppercase">
                           <th className="p-3 font-semibold">{language === "zh" ? "客户全称" : "Name"}</th>
                           <th className="p-3 font-semibold">{language === "zh" ? "签约状态" : "Status"}</th>
                           <th className="p-3 font-semibold text-right">{language === "zh" ? "专项预算" : "Budget"}</th>
@@ -1338,7 +1338,7 @@ export default function ProductDemo() {
                             {/* Status cell with dropdown option */}
                             <td className="p-3">
                               {activeTab === "automatic" ? (
-                                <span className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-medium font-mono ${
+                                <span className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-medium font-sans ${
                                   row.status === "Active" ? "bg-green-50 text-green-700" :
                                   row.status === "In Progress" ? "bg-amber-50 text-amber-700" :
                                   "bg-gray-100 text-gray-600"
@@ -1355,7 +1355,7 @@ export default function ProductDemo() {
                                   aria-label="Project Status"
                                   value={row.status}
                                   onChange={(e) => handleDbRowChange(row.id, "status", e.target.value)}
-                                  className="text-[10px] font-mono border border-gray-200 rounded px-1.5 py-0.5 outline-none bg-white cursor-pointer"
+                                  className="text-[10px] font-sans border border-gray-200 rounded px-1.5 py-0.5 outline-none bg-white cursor-pointer"
                                 >
                                   <option value="Active">Active</option>
                                   <option value="In Progress">In Progress</option>
@@ -1367,9 +1367,9 @@ export default function ProductDemo() {
                             {/* Budget cell with number parsing */}
                             <td className="p-3 text-right">
                               {activeTab === "automatic" ? (
-                                <span className="font-mono font-bold text-gray-900">${row.budget.toLocaleString()}</span>
+                                <span className="font-sans font-bold text-gray-900">${row.budget.toLocaleString()}</span>
                               ) : (
-                                <div className="flex items-center justify-end font-mono">
+                                <div className="flex items-center justify-end font-sans">
                                   <span>$</span>
                                   <input
                                     type="number"
@@ -1385,7 +1385,7 @@ export default function ProductDemo() {
                             {/* Owner cell */}
                             <td className="p-3">
                               <div className="flex items-center gap-1.5">
-                                <div className="w-4 h-4 rounded-full bg-[#FF6B52]/10 text-[#FF6B52] flex items-center justify-center font-mono text-[8px] font-bold uppercase">
+                                <div className="w-4 h-4 rounded-full bg-[#FF6B52]/10 text-[#FF6B52] flex items-center justify-center font-sans text-[8px] font-bold uppercase">
                                   {row.owner.slice(0, 2).replace(/\s/g, "")}
                                 </div>
                                 {activeTab === "automatic" ? (
@@ -1418,7 +1418,7 @@ export default function ProductDemo() {
                         ))}
 
                         {/* Totals Formula Row */}
-                        <tr className="bg-gray-50/70 border-t border-gray-200 font-mono text-[11px] font-bold">
+                        <tr className="bg-gray-50/70 border-t border-gray-200 font-sans text-[11px] font-bold">
                           <td className="p-3 text-gray-500 uppercase">{language === "zh" ? "📊 自动统计总和 (Formula)" : "📊 Formula Sum total"}</td>
                           <td></td>
                           <td className="p-3 text-right text-[#FF6B52] font-semibold text-xs border-r border-transparent">
@@ -1434,7 +1434,7 @@ export default function ProductDemo() {
                   </div>
 
                   {dbRows.length === 0 && (
-                    <div className="text-center py-6 text-gray-300 italic text-xs font-mono">
+                    <div className="text-center py-6 text-gray-300 italic text-xs font-sans">
                       {language === "zh" ? "表格暂无数据。点击上方的 [+ 新增数据行] 录入新关系表。" : "Database has been emptied. Click Add Row button to input details."}
                     </div>
                   )}
@@ -1457,7 +1457,7 @@ export default function ProductDemo() {
                         </div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                           <div className="space-y-1">
-                            <label className="text-[10px] text-gray-400 font-mono uppercase">{language === "zh" ? "客户全称" : "Client Name"}</label>
+                            <label className="text-[10px] text-gray-400 font-sans uppercase">{language === "zh" ? "客户全称" : "Client Name"}</label>
                             <input 
                               type="text"
                               value={newDbClientName}
@@ -1467,7 +1467,7 @@ export default function ProductDemo() {
                             />
                           </div>
                           <div className="space-y-1">
-                            <label className="text-[10px] text-gray-400 font-mono uppercase">{language === "zh" ? "签约状态" : "Status"}</label>
+                            <label className="text-[10px] text-gray-400 font-sans uppercase">{language === "zh" ? "签约状态" : "Status"}</label>
                             <select 
                               value={newDbClientStatus}
                               onChange={(e) => setNewDbClientStatus(e.target.value)}
@@ -1479,17 +1479,17 @@ export default function ProductDemo() {
                             </select>
                           </div>
                           <div className="space-y-1">
-                            <label className="text-[10px] text-gray-400 font-mono uppercase">{language === "zh" ? "专项预算 ($)" : "Budget ($)"}</label>
+                            <label className="text-[10px] text-gray-400 font-sans uppercase">{language === "zh" ? "专项预算 ($)" : "Budget ($)"}</label>
                             <input 
                               type="number"
                               value={newDbClientBudget === 0 ? "" : newDbClientBudget}
                               onChange={(e) => setNewDbClientBudget(Number(e.target.value))}
                               placeholder="30000"
-                              className="w-full text-xs p-2 bg-white border border-gray-200 rounded focus:border-[#FF6B52] outline-none font-mono"
+                              className="w-full text-xs p-2 bg-white border border-gray-200 rounded focus:border-[#FF6B52] outline-none font-sans"
                             />
                           </div>
                           <div className="space-y-1">
-                            <label className="text-[10px] text-gray-400 font-mono uppercase">{language === "zh" ? "主负责人" : "Manager"}</label>
+                            <label className="text-[10px] text-gray-400 font-sans uppercase">{language === "zh" ? "主负责人" : "Manager"}</label>
                             <input 
                               type="text"
                               value={newDbClientOwner}
@@ -1499,7 +1499,7 @@ export default function ProductDemo() {
                             />
                           </div>
                         </div>
-                        <div className="flex justify-end gap-2 pt-1.5 text-[10px] font-mono">
+                        <div className="flex justify-end gap-2 pt-1.5 text-[10px] font-sans">
                           <button 
                             type="button"
                             onClick={() => {
@@ -1561,7 +1561,7 @@ export default function ProductDemo() {
                       <MessageSquare className="w-5 h-5 text-[#FF6B52]" />
                       <span>{language === "zh" ? "产品研发协同流水" : "Collaborative Team flow Chat (L3)"}</span>
                     </h3>
-                    <p className="text-[10px] font-mono text-[#999999] mt-0.5">
+                    <p className="text-[10px] font-sans text-[#999999] mt-0.5">
                       {language === "zh" ? "无缝拼装在文档里的实时对话历史块单元，支持原地评论与快速归档" : "Coexisting with rich documents. Every comment thread is represented as custom block snippets."}
                     </p>
                   </div>
@@ -1570,13 +1570,13 @@ export default function ProductDemo() {
                   <div className="space-y-3.5 max-w-xl max-h-[220px] overflow-y-auto pr-2">
                     {flowMessages.map((msg) => (
                       <div key={msg.id} className="flex gap-3 items-start bg-gray-50/70 hover:bg-gray-50 p-2.5 rounded-lg border border-gray-100 transition-colors">
-                        <div className="w-6 h-6 rounded-md bg-black text-white flex items-center justify-center text-[10px] font-bold shrink-0 font-mono">
+                        <div className="w-6 h-6 rounded-md bg-black text-white flex items-center justify-center text-[10px] font-bold shrink-0 font-sans">
                           {msg.avatar}
                         </div>
                         <div className="space-y-1 w-full min-w-0">
                           <div className="flex items-center justify-between">
                             <span className="font-sans text-xs font-bold text-black">{msg.author}</span>
-                            <span className="font-mono text-[8px] text-gray-400">10:42 AM</span>
+                            <span className="font-sans text-[8px] text-gray-400">10:42 AM</span>
                           </div>
                           <p className="font-sans text-xs text-[#555555] leading-normal break-words">
                             {msg.message}
@@ -1598,7 +1598,7 @@ export default function ProductDemo() {
                     <button
                       type="submit"
                       disabled={!newMsgText.trim()}
-                      className="bg-[#FF6B52] cursor-pointer text-white px-5 py-2 hover:bg-[#ff5538] text-xs font-mono font-bold uppercase transition-colors shrink-0 disabled:opacity-40 disabled:cursor-not-allowed"
+                      className="bg-[#FF6B52] cursor-pointer text-white px-5 py-2 hover:bg-[#ff5538] text-xs font-sans font-bold uppercase transition-colors shrink-0 disabled:opacity-40 disabled:cursor-not-allowed"
                     >
                       Post
                     </button>
@@ -1627,7 +1627,7 @@ export default function ProductDemo() {
                     </div>
 
                     {/* Selector Buttons */}
-                    <div className="flex bg-white p-1 border border-gray-200 rounded text-[10px] font-mono shrink-0">
+                    <div className="flex bg-white p-1 border border-gray-200 rounded text-[10px] font-sans shrink-0">
                       <button 
                         onClick={() => { setActiveTemplate("wiki"); setDemoLog(language === "zh" ? "载入了高维结构化企业知识库模版。" : "Loaded enterprise knowledge base layout."); }}
                         disabled={isPlaying}
@@ -1666,7 +1666,7 @@ export default function ProductDemo() {
                           <h5 className="font-sans font-bold text-xs text-black uppercase tracking-wider">
                             {language === "zh" ? "应用场景一 • 各部门多功能知识库系统" : "PRESET WORKSPACE A • MULTIPLE KNOWLEDGE WEB WIKIS"}
                           </h5>
-                          <p className="text-[10px] text-[#B5B5B5] font-mono uppercase">
+                          <p className="text-[10px] text-[#B5B5B5] font-sans uppercase">
                             Preset Category: Enterprise Knowledge Bases
                           </p>
                         </div>
@@ -1706,7 +1706,7 @@ export default function ProductDemo() {
                                 : "Nests operational parameters like concurrent DAUs, dynamic throughput latencies & rule checkers using real reactive indicators."}
                             </p>
                           </div>
-                          <div className="flex items-center gap-1.5 mt-3 pt-2 border-t border-dashed border-gray-200 w-full text-[9px] font-mono font-bold text-[#FF6B52]">
+                          <div className="flex items-center gap-1.5 mt-3 pt-2 border-t border-dashed border-gray-200 w-full text-[9px] font-sans font-bold text-[#FF6B52]">
                             <Sparkles className="w-3 h-3 text-[#FF6B52]" />
                             <span>15,000 Concurrent Max</span>
                           </div>
@@ -1743,7 +1743,7 @@ export default function ProductDemo() {
                                 : "Leverage local option vesting rules, interactive onboarding checklists, and core partner portfolio cards."}
                             </p>
                           </div>
-                          <div className="flex items-center gap-1.5 mt-3 pt-2 border-t border-dashed border-gray-200 w-full text-[9px] font-mono font-bold text-indigo-400">
+                          <div className="flex items-center gap-1.5 mt-3 pt-2 border-t border-dashed border-gray-200 w-full text-[9px] font-sans font-bold text-indigo-400">
                             <Layers className="w-3 h-3 text-indigo-400" />
                             <span>Calculated Value Sync</span>
                           </div>
@@ -1756,7 +1756,7 @@ export default function ProductDemo() {
                           {/* Top Header of spec manual simulation */}
                           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-gray-200/60 pb-3">
                             <div className="space-y-0.5">
-                              <div className="flex items-center gap-1.5 text-[10px] font-mono text-gray-400">
+                              <div className="flex items-center gap-1.5 text-[10px] font-sans text-gray-400">
                                 <FileText className="w-3 h-3 text-[#FF6B52]" />
                                 <span>WORKSPACE_SPEC / DESIGN_BOARD / v1.5</span>
                               </div>
@@ -1766,7 +1766,7 @@ export default function ProductDemo() {
                             </div>
 
                             {/* Internal Navigation Sub-tabs inside handbook */}
-                            <div className="flex bg-white border border-gray-350 p-0.5 rounded text-[9px] font-mono">
+                            <div className="flex bg-white border border-gray-350 p-0.5 rounded text-[9px] font-sans">
                               <button 
                                 onClick={() => setPrdActiveTab("overview")}
                                 className={`px-2 py-1 rounded transition-colors ${prdActiveTab === "overview" ? "bg-black text-white font-bold" : "text-gray-500 hover:text-black"}`}
@@ -1793,7 +1793,7 @@ export default function ProductDemo() {
 
                               {/* Interactive Slider */}
                               <div className="bg-gray-50/70 border border-gray-200 p-4 rounded-md space-y-3">
-                                <div className="flex items-center justify-between text-[11px] font-mono">
+                                <div className="flex items-center justify-between text-[11px] font-sans">
                                   <span className="text-gray-600 font-semibold">{language === "zh" ? "虚拟每日活跃用户 (DAU)" : "Simulated Active Users (DAU)"}</span>
                                   <span className="text-[#FF6B52] font-extrabold text-xs">{prdVotingUsers.toLocaleString()} Users / 天</span>
                                 </div>
@@ -1812,23 +1812,23 @@ export default function ProductDemo() {
                                 {/* Formula output grid */}
                                 <div className="grid grid-cols-3 gap-2 pt-2 border-t border-gray-200 border-dashed">
                                   <div className="p-2 bg-white rounded border border-gray-100 space-y-0.5 text-center">
-                                    <div className="text-[8px] font-mono text-gray-400 uppercase">{language === "zh" ? "出口频宽" : "Bandwidth"}</div>
-                                    <div className="text-xs font-mono font-bold text-black text-center">{(prdVotingUsers * 0.003).toFixed(2)} MB/s</div>
+                                    <div className="text-[8px] font-sans text-gray-400 uppercase">{language === "zh" ? "出口频宽" : "Bandwidth"}</div>
+                                    <div className="text-xs font-sans font-bold text-black text-center">{(prdVotingUsers * 0.003).toFixed(2)} MB/s</div>
                                   </div>
                                   <div className="p-2 bg-white rounded border border-gray-100 space-y-0.5 text-center">
-                                    <div className="text-[8px] font-mono text-gray-400 uppercase">{language === "zh" ? "并行吞吐" : "Throughput"}</div>
-                                    <div className="text-xs font-mono font-bold text-black text-center">{(prdVotingUsers * 0.28).toFixed(0)} QPS</div>
+                                    <div className="text-[8px] font-sans text-gray-400 uppercase">{language === "zh" ? "并行吞吐" : "Throughput"}</div>
+                                    <div className="text-xs font-sans font-bold text-black text-center">{(prdVotingUsers * 0.28).toFixed(0)} QPS</div>
                                   </div>
                                   <div className="p-2 bg-white rounded border border-gray-100 space-y-0.5 text-center">
-                                    <div className="text-[8px] font-mono text-gray-400 uppercase">{language === "zh" ? "核心延迟估" : "Target Latency"}</div>
-                                    <div className="text-xs font-mono font-bold text-emerald-600 text-center">{(12 + prdVotingUsers / 8000).toFixed(1)} ms</div>
+                                    <div className="text-[8px] font-sans text-gray-400 uppercase">{language === "zh" ? "核心延迟估" : "Target Latency"}</div>
+                                    <div className="text-xs font-sans font-bold text-emerald-600 text-center">{(12 + prdVotingUsers / 8000).toFixed(1)} ms</div>
                                   </div>
                                 </div>
                               </div>
 
                               {/* Save specs button */}
                               <div className="flex items-center justify-between pt-1">
-                                <span className="text-[9px] font-mono text-gray-400">
+                                <span className="text-[9px] font-sans text-gray-400">
                                   {language === "zh" ? "* 修改将直接联动写入底层系统变量" : "* All formulas react locally inside client browser state"}
                                 </span>
                                 <button
@@ -1841,7 +1841,7 @@ export default function ProductDemo() {
                                       setDemoLog(language === "zh" ? "取消签署。规格重新变回起草中状态。" : "Withdrew signature approval. Specification status reset to Draft.");
                                     }
                                   }}
-                                  className={`px-3.5 py-1.5 font-mono text-[10px] cursor-pointer rounded transition-all duration-200 flex items-center gap-1 font-bold ${
+                                  className={`px-3.5 py-1.5 font-sans text-[10px] cursor-pointer rounded transition-all duration-200 flex items-center gap-1 font-bold ${
                                     prdSystemApproved ? "bg-emerald-50 border border-emerald-300 text-emerald-700 font-bold" : "bg-[#FF6B52] hover:bg-[#ff5538] text-white"
                                   }`}
                                 >
@@ -1872,7 +1872,7 @@ export default function ProductDemo() {
                                         setPrdItems(prev => prev.map(p => p.id === item.id ? { ...p, valid: !p.valid } : p));
                                         setDemoLog(language === "zh" ? `更新了条目 [${item.id}] 的契约有效校验位。` : `Modified strict verification signature status for core entry index.`);
                                       }}
-                                      className={`text-[9px] font-mono cursor-pointer px-2 py-0.5 rounded border transition-colors ${
+                                      className={`text-[9px] font-sans cursor-pointer px-2 py-0.5 rounded border transition-colors ${
                                         item.valid 
                                           ? "bg-green-50 text-green-700 border-green-200 font-bold" 
                                           : "bg-red-50 text-red-700 border-red-200 font-bold"
@@ -1888,7 +1888,7 @@ export default function ProductDemo() {
                                   <button
                                     type="button"
                                     onClick={() => setShowAddPrdRuleForm(true)}
-                                    className="w-full flex items-center justify-center gap-1.5 py-2 border border-dashed border-gray-300 hover:border-[#FF6B52] rounded text-[10px] text-gray-400 hover:text-[#FF6B52] transition-colors cursor-pointer font-mono"
+                                    className="w-full flex items-center justify-center gap-1.5 py-2 border border-dashed border-gray-300 hover:border-[#FF6B52] rounded text-[10px] text-gray-400 hover:text-[#FF6B52] transition-colors cursor-pointer font-sans"
                                   >
                                     <Plus className="w-3.5 h-3.5" />
                                     <span>{language === "zh" ? "+ 创建说明手册规则约束" : "+ New Spec Guideline Constraint"}</span>
@@ -1912,7 +1912,7 @@ export default function ProductDemo() {
                                       placeholder="Rule details text description in English..."
                                       className="w-full text-xs p-1.5 bg-gray-50 border border-gray-200 rounded focus:border-[#FF6B52] outline-none font-sans"
                                     />
-                                    <div className="flex justify-end gap-1.5 pt-1 text-[9px] font-mono">
+                                    <div className="flex justify-end gap-1.5 pt-1 text-[9px] font-sans">
                                       <button 
                                         type="button"
                                         onClick={() => {
@@ -1963,7 +1963,7 @@ export default function ProductDemo() {
                           {/* HR Manual simulated header */}
                           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-gray-200/60 pb-3">
                             <div className="space-y-0.5">
-                              <div className="flex items-center gap-1.5 text-[10px] font-mono text-gray-400">
+                              <div className="flex items-center gap-1.5 text-[10px] font-sans text-gray-400">
                                 <User className="w-3 h-3 text-indigo-500" />
                                 <span>WORKSPACE_HR / EMPLOYEES_PARTNERS / DIRECTORY</span>
                               </div>
@@ -1973,7 +1973,7 @@ export default function ProductDemo() {
                             </div>
 
                             {/* Sub tab navigation for HR section */}
-                            <div className="flex bg-white border border-gray-200 p-0.5 rounded text-[9px] font-mono">
+                            <div className="flex bg-white border border-gray-200 p-0.5 rounded text-[9px] font-sans">
                               <button 
                                 onClick={() => setHrActiveTab("checklist")}
                                 className={`px-2 py-1 rounded transition-colors ${hrActiveTab === "checklist" ? "bg-indigo-600 text-white font-bold" : "text-gray-500 hover:text-indigo-600"}`}
@@ -2006,7 +2006,7 @@ export default function ProductDemo() {
 
                               {/* Progress bar */}
                               <div className="space-y-1.5">
-                                <div className="flex items-center justify-between text-[10px] font-mono text-gray-500">
+                                <div className="flex items-center justify-between text-[10px] font-sans text-gray-500">
                                   <span>{language === "zh" ? "入职说明手续进度" : "Onboarding Milestones Completed"}</span>
                                   <span className="font-bold text-indigo-600">
                                     {(hrOnboardingTasks.filter(t => t.checked).length / hrOnboardingTasks.length * 100).toFixed(0)}%
@@ -2047,7 +2047,7 @@ export default function ProductDemo() {
                                   <button
                                     type="button"
                                     onClick={() => setShowAddHrTaskForm(true)}
-                                    className="w-full flex items-center justify-center gap-1.5 py-1.5 border border-dashed border-gray-300 hover:border-indigo-400 rounded text-[10px] text-gray-400 hover:text-indigo-600 transition-colors cursor-pointer font-mono"
+                                    className="w-full flex items-center justify-center gap-1.5 py-1.5 border border-dashed border-gray-300 hover:border-indigo-400 rounded text-[10px] text-gray-400 hover:text-indigo-600 transition-colors cursor-pointer font-sans"
                                   >
                                     <Plus className="w-3.5 h-3.5" />
                                     <span>{language === "zh" ? "+ 增加入职规范勾选项" : "+ Add Onboarding Milestone"}</span>
@@ -2071,7 +2071,7 @@ export default function ProductDemo() {
                                       placeholder="Task description content in English..."
                                       className="w-full text-xs p-1.5 bg-gray-50 border border-gray-200 rounded focus:border-indigo-500 outline-none font-sans"
                                     />
-                                    <div className="flex justify-end gap-1.5 pt-1 text-[9px] font-mono">
+                                    <div className="flex justify-end gap-1.5 pt-1 text-[9px] font-sans">
                                       <button 
                                         type="button"
                                         onClick={() => {
@@ -2127,7 +2127,7 @@ export default function ProductDemo() {
                                 <div className="space-y-2.5">
                                   {/* Shares Slider */}
                                   <div className="space-y-1">
-                                    <div className="flex justify-between text-[10px] font-mono">
+                                    <div className="flex justify-between text-[10px] font-sans">
                                       <span className="text-gray-600">{language === "zh" ? "被分配的期权股本总数" : "Vested Option Shares"}</span>
                                       <span className="font-bold text-indigo-600">{hrOptionsCount.toLocaleString()} 股 (Shares)</span>
                                     </div>
@@ -2144,7 +2144,7 @@ export default function ProductDemo() {
 
                                   {/* Price Slider */}
                                   <div className="space-y-1">
-                                    <div className="flex justify-between text-[10px] font-mono">
+                                    <div className="flex justify-between text-[10px] font-sans">
                                       <span className="text-gray-600">{language === "zh" ? "设想成长基准后的每股期权价格 ($)" : "Estimated Share Price ($)"}</span>
                                       <span className="font-bold text-indigo-600">${hrProjectedPrice} / 股 (per share)</span>
                                     </div>
@@ -2161,7 +2161,7 @@ export default function ProductDemo() {
 
                                   {/* Vesting Years */}
                                   <div className="space-y-1">
-                                    <div className="flex justify-between text-[10px] font-mono">
+                                    <div className="flex justify-between text-[10px] font-sans">
                                       <span className="text-gray-600">{language === "zh" ? "期权限制分期行权期限" : "Vesting Schedule Duration"}</span>
                                       <span className="font-bold text-indigo-600">{hrVestingYears} {language === "zh" ? "年" : "Years"}</span>
                                     </div>
@@ -2180,12 +2180,12 @@ export default function ProductDemo() {
                                 {/* Outputs */}
                                 <div className="grid grid-cols-2 gap-3 pt-3 border-t border-dashed border-gray-200">
                                   <div className="p-2.5 bg-indigo-50/50 rounded-md border border-indigo-100 text-center col-span-1">
-                                    <div className="text-[8px] font-mono text-gray-400 uppercase leading-none pb-1">{language === "zh" ? "期权终生总估值" : "Total Project Value"}</div>
-                                    <div className="text-xs font-mono font-bold text-indigo-700">${(hrOptionsCount * hrProjectedPrice).toLocaleString()}</div>
+                                    <div className="text-[8px] font-sans text-gray-400 uppercase leading-none pb-1">{language === "zh" ? "期权终生总估值" : "Total Project Value"}</div>
+                                    <div className="text-xs font-sans font-bold text-indigo-700">${(hrOptionsCount * hrProjectedPrice).toLocaleString()}</div>
                                   </div>
                                   <div className="p-2.5 bg-indigo-50/50 rounded-md border border-indigo-100 text-center col-span-1">
-                                    <div className="text-[8px] font-mono text-gray-400 uppercase leading-none pb-1">{language === "zh" ? "扣除年限平均解禁" : "Vested per single year"}</div>
-                                    <div className="text-xs font-mono font-bold text-black">${(hrOptionsCount * hrProjectedPrice / hrVestingYears).toLocaleString()}</div>
+                                    <div className="text-[8px] font-sans text-gray-400 uppercase leading-none pb-1">{language === "zh" ? "扣除年限平均解禁" : "Vested per single year"}</div>
+                                    <div className="text-xs font-sans font-bold text-black">${(hrOptionsCount * hrProjectedPrice / hrVestingYears).toLocaleString()}</div>
                                   </div>
                                 </div>
                               </div>
@@ -2224,7 +2224,7 @@ export default function ProductDemo() {
                                 <button
                                   type="button"
                                   onClick={() => setShowAddPartnerForm(!showAddPartnerForm)}
-                                  className="p-2 rounded border border-dashed border-gray-300 text-gray-400 hover:text-indigo-600 hover:border-indigo-400 text-center font-mono text-[9px] font-bold cursor-pointer transition-colors"
+                                  className="p-2 rounded border border-dashed border-gray-300 text-gray-400 hover:text-indigo-600 hover:border-indigo-400 text-center font-sans text-[9px] font-bold cursor-pointer transition-colors"
                                 >
                                   {language === "zh" ? "+ 增选合伙伙伴" : "+ Add Partner"}
                                 </button>
@@ -2273,7 +2273,7 @@ export default function ProductDemo() {
                                     placeholder="English text details describing partner contributions and organizational alignment rules..."
                                     className="w-full text-xs p-1.5 bg-white border border-gray-200 rounded focus:border-indigo-400 outline-none font-sans"
                                   />
-                                  <div className="flex justify-end gap-1.5 pt-1 text-[9px] font-mono">
+                                  <div className="flex justify-end gap-1.5 pt-1 text-[9px] font-sans">
                                     <button 
                                       type="button"
                                       onClick={() => {
@@ -2359,7 +2359,7 @@ export default function ProductDemo() {
                           <h5 className="font-sans font-bold text-xs text-black">
                             {language === "zh" ? "应用场景二 • 敏捷研发任务看板部件" : "PRESET WORKSPACE B • AGILE DEVELOPMENT KANBAN WIDGET"}
                           </h5>
-                          <p className="text-[10px] text-[#B5B5B5] font-mono uppercase">
+                          <p className="text-[10px] text-[#B5B5B5] font-sans uppercase">
                             {language === "zh" ? "可在下方自由移动或新增任务卡片" : "Move task block cards crosscolumns below"}
                           </p>
                         </div>
@@ -2372,11 +2372,11 @@ export default function ProductDemo() {
                         <div className="bg-[#FAF9F9] border border-gray-200/60 p-3 rounded-lg flex flex-col justify-between min-h-[220px]">
                           <div className="space-y-2">
                             <div className="flex items-center justify-between border-b border-gray-200/50 pb-1.5 mb-2">
-                              <span className="text-[10px] font-mono font-bold text-gray-500 uppercase flex items-center gap-1.5">
+                              <span className="text-[10px] font-sans font-bold text-gray-500 uppercase flex items-center gap-1.5">
                                 <span className="w-1.5 h-1.5 rounded-full bg-gray-400"></span>
                                 {language === "zh" ? "待规划 Tasks" : "Backlog"}
                               </span>
-                              <span className="bg-gray-200/60 text-gray-600 font-mono text-[9px] px-1.5 py-0.5 rounded-full font-bold">
+                              <span className="bg-gray-200/60 text-gray-600 font-sans text-[9px] px-1.5 py-0.5 rounded-full font-bold">
                                 {kanbanItems.filter(item => item.column === "backlog").length}
                               </span>
                             </div>
@@ -2387,10 +2387,10 @@ export default function ProductDemo() {
                                   <div className="font-sans font-bold text-[11px] text-black pr-4">{item.title}</div>
                                   <p className="text-[9px] text-gray-500 font-sans leading-normal">{item.desc}</p>
                                   <div className="flex items-center justify-between pt-1">
-                                    <span className="font-mono text-[7px] text-gray-300">#{item.id.slice(-4)}</span>
+                                    <span className="font-sans text-[7px] text-gray-300">#{item.id.slice(-4)}</span>
                                     <button 
                                       onClick={() => moveKanbanItem(item.id)}
-                                      className="text-[8px] font-mono text-[#FF6B52] border border-[#FF6B52]/20 hover:bg-[#FF6B52]/5 px-1.5 py-0.5 rounded cursor-pointer transition-all"
+                                      className="text-[8px] font-sans text-[#FF6B52] border border-[#FF6B52]/20 hover:bg-[#FF6B52]/5 px-1.5 py-0.5 rounded cursor-pointer transition-all"
                                     >
                                       Move ➡
                                     </button>
@@ -2422,7 +2422,7 @@ export default function ProductDemo() {
                               <button 
                                 type="submit" 
                                 disabled={!newKanbanName.trim()}
-                                className="bg-[#FF6B52] text-white px-2 py-1 rounded text-[10px] font-mono disabled:opacity-40"
+                                className="bg-[#FF6B52] text-white px-2 py-1 rounded text-[10px] font-sans disabled:opacity-40"
                               >
                                 +
                               </button>
@@ -2433,11 +2433,11 @@ export default function ProductDemo() {
                         {/* Column 2: In Progress */}
                         <div className="bg-[#FAF9F9] border border-gray-200/60 p-3 rounded-lg min-h-[220px]">
                           <div className="flex items-center justify-between border-b border-gray-200/50 pb-1.5 mb-2">
-                            <span className="text-[10px] font-mono font-bold text-gray-500 uppercase flex items-center gap-1.5">
+                            <span className="text-[10px] font-sans font-bold text-gray-500 uppercase flex items-center gap-1.5">
                               <span className="w-1.5 h-1.5 rounded-full bg-[#FF6B52]"></span>
                               {language === "zh" ? "进行中 Active" : "In Progress"}
                             </span>
-                            <span className="bg-[#FF6B52]/10 text-[#FF6B52] font-mono text-[9px] px-1.5 py-0.5 rounded-full font-bold">
+                            <span className="bg-[#FF6B52]/10 text-[#FF6B52] font-sans text-[9px] px-1.5 py-0.5 rounded-full font-bold">
                               {kanbanItems.filter(item => item.column === "progress").length}
                             </span>
                           </div>
@@ -2448,10 +2448,10 @@ export default function ProductDemo() {
                                 <div className="font-sans font-bold text-[11px] text-black pr-4">{item.title}</div>
                                 <p className="text-[9px] text-gray-500 font-sans leading-normal">{item.desc}</p>
                                 <div className="flex items-center justify-between pt-1">
-                                  <span className="font-mono text-[7px] text-gray-300">#{item.id.slice(-4)}</span>
+                                  <span className="font-sans text-[7px] text-gray-300">#{item.id.slice(-4)}</span>
                                   <button 
                                     onClick={() => moveKanbanItem(item.id)}
-                                    className="text-[8px] font-mono text-gray-600 border border-gray-200 hover:bg-gray-50 px-1.5 py-0.5 rounded cursor-pointer transition-all"
+                                    className="text-[8px] font-sans text-gray-600 border border-gray-200 hover:bg-gray-50 px-1.5 py-0.5 rounded cursor-pointer transition-all"
                                   >
                                     Done ➡
                                   </button>
@@ -2472,11 +2472,11 @@ export default function ProductDemo() {
                         {/* Column 3: Done */}
                         <div className="bg-[#FAF9F9] border border-gray-200/60 p-3 rounded-lg min-h-[220px]">
                           <div className="flex items-center justify-between border-b border-gray-200/50 pb-1.5 mb-2">
-                            <span className="text-[10px] font-mono font-bold text-gray-500 uppercase flex items-center gap-1.5">
+                            <span className="text-[10px] font-sans font-bold text-gray-500 uppercase flex items-center gap-1.5">
                               <span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>
                               {language === "zh" ? "已归档 Completed" : "Completed"}
                             </span>
-                            <span className="bg-green-100 text-green-700 font-mono text-[9px] px-1.5 py-0.5 rounded-full font-bold">
+                            <span className="bg-green-100 text-green-700 font-sans text-[9px] px-1.5 py-0.5 rounded-full font-bold">
                               {kanbanItems.filter(item => item.column === "done").length}
                             </span>
                           </div>
@@ -2487,10 +2487,10 @@ export default function ProductDemo() {
                                 <div className="font-sans font-bold text-[11px] text-gray-400 line-through pr-4">{item.title}</div>
                                 <p className="text-[9px] text-gray-400 font-sans line-through leading-normal">{item.desc}</p>
                                 <div className="flex items-center justify-between pt-1">
-                                  <span className="font-mono text-[7px] text-gray-300">#{item.id.slice(-4)}</span>
+                                  <span className="font-sans text-[7px] text-gray-300">#{item.id.slice(-4)}</span>
                                   <button 
                                     onClick={() => moveKanbanItem(item.id)}
-                                    className="text-[8px] font-mono text-gray-400 border border-gray-200 hover:bg-gray-50 px-1.5 py-0.5 rounded cursor-pointer transition-all"
+                                    className="text-[8px] font-sans text-gray-400 border border-gray-200 hover:bg-gray-50 px-1.5 py-0.5 rounded cursor-pointer transition-all"
                                   >
                                     Revive ↺
                                   </button>
@@ -2519,7 +2519,7 @@ export default function ProductDemo() {
                         <h5 className="font-sans font-bold text-xs text-black">
                           {language === "zh" ? "应用场景三 • 多维财务账务记账与联动分析 (Progress Metrics)" : "PRESET WORKSPACE C • RELATIONAL EXPENSE ANALYST MATRIX"}
                         </h5>
-                        <p className="text-[10px] text-[#B5B5B5] font-mono uppercase">
+                        <p className="text-[10px] text-[#B5B5B5] font-sans uppercase">
                           {language === "zh" ? "点击 +$500 实时更新对应款项进度条及总体预算模型" : "Click +$500 button to update progress bars dynamically"}
                         </p>
                       </div>
@@ -2533,12 +2533,12 @@ export default function ProductDemo() {
                               <div className="flex items-center justify-between text-[11px]">
                                 <span className="font-bold text-gray-800">{item.category}</span>
                                 <div className="flex items-center gap-3">
-                                  <span className="font-mono text-gray-500">
+                                  <span className="font-sans text-gray-500">
                                     ${item.spent.toLocaleString()} / <strong>${item.limit.toLocaleString()}</strong> ({percent}%)
                                   </span>
                                   <button
                                     onClick={() => chargeLedgerItem(item.id)}
-                                    className="px-2 py-0.5 font-mono text-[9px] font-bold border border-gray-300 rounded cursor-pointer hover:border-black transition-colors"
+                                    className="px-2 py-0.5 font-sans text-[9px] font-bold border border-gray-300 rounded cursor-pointer hover:border-black transition-colors"
                                   >
                                     +$500
                                   </button>
@@ -2561,7 +2561,7 @@ export default function ProductDemo() {
                           <button
                             type="button"
                             onClick={() => setShowAddLedgerForm(true)}
-                            className="w-full flex items-center justify-center gap-1.5 py-2 border border-dashed border-gray-300 hover:border-black rounded text-[10px] text-gray-400 hover:text-black transition-colors cursor-pointer font-mono"
+                            className="w-full flex items-center justify-center gap-1.5 py-2 border border-dashed border-gray-300 hover:border-black rounded text-[10px] text-gray-400 hover:text-black transition-colors cursor-pointer font-sans"
                           >
                             <Plus className="w-3.5 h-3.5" />
                             <span>{language === "zh" ? "+ 增加入账预算项目" : "+ Add Ledger Cost Category"}</span>
@@ -2580,17 +2580,17 @@ export default function ProductDemo() {
                                 className="w-full text-xs p-1.5 bg-white border border-gray-200 rounded focus:border-black outline-none font-sans"
                               />
                               <div className="flex items-center gap-2">
-                                <span className="text-[10px] text-gray-400 font-mono">Limit:</span>
+                                <span className="text-[10px] text-gray-400 font-sans">Limit:</span>
                                 <input 
                                   type="number"
                                   value={newLedgeLimit === 0 ? "" : newLedgeLimit}
                                   onChange={(e) => setNewLedgeLimit(Number(e.target.value))}
-                                  className="w-full text-xs p-1.5 bg-white border border-gray-200 rounded focus:border-black outline-none font-mono"
+                                  className="w-full text-xs p-1.5 bg-white border border-gray-200 rounded focus:border-black outline-none font-sans"
                                   placeholder="5000"
                                 />
                               </div>
                             </div>
-                            <div className="flex justify-end gap-1.5 text-[9px] font-mono">
+                            <div className="flex justify-end gap-1.5 text-[9px] font-sans">
                               <button 
                                 type="button"
                                 onClick={() => {
@@ -2633,7 +2633,7 @@ export default function ProductDemo() {
                       </div>
 
                       {/* Cumulative analytics stats card */}
-                      <div className="bg-gray-50 border border-gray-200/70 p-3 rounded flex justify-between items-center font-mono text-[10px]">
+                      <div className="bg-gray-50 border border-gray-200/70 p-3 rounded flex justify-between items-center font-sans text-[10px]">
                         <span>ACCOUNT BALANCE ANALYTICS (FORMULA CORE)</span>
                         <span className="text-black font-bold">
                           Total Budget Spent: ${ledgerItems.reduce((a, b) => a + b.spent, 0).toLocaleString()}
@@ -2646,7 +2646,7 @@ export default function ProductDemo() {
               )}
 
               {/* Shared workspace status footer bar */}
-              <div className="mt-8 border-t border-gray-100 pt-3.5 font-mono text-[9px] text-[#B5B5B5] flex items-center justify-between select-none">
+              <div className="mt-8 border-t border-gray-100 pt-3.5 font-sans text-[9px] text-[#B5B5B5] flex items-center justify-between select-none">
                 <span>{t.autoSaved}</span>
                 <span className="text-[#FF6B52] font-semibold flex items-center gap-1">
                   <span>{t.reactCanvas}</span>
@@ -2659,7 +2659,7 @@ export default function ProductDemo() {
           </div>
 
           {/* Bottom Interactive Terminal Status bar */}
-          <div className="bg-gray-50 border-t border-[#EEEEEE] px-4 py-2.5 text-[10px] font-mono text-[#555555] flex items-center justify-between gap-4 select-none">
+          <div className="bg-gray-50 border-t border-[#EEEEEE] px-4 py-2.5 text-[10px] font-sans text-[#555555] flex items-center justify-between gap-4 select-none">
             <span className="flex items-center gap-1.5 flex-1 min-w-0">
               <Terminal className="w-3.5 h-3.5 text-gray-400 shrink-0" />
               <span className="shrink-0 font-bold text-gray-600">{t.statusLogLabel}</span>

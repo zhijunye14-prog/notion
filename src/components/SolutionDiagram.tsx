@@ -123,7 +123,7 @@ export default function SolutionDiagram() {
   return (
     <section id="solution" className="slide-section py-24 px-6 md:px-16 lg:px-24 bg-white border-t border-gray-100 flex flex-col justify-center">
       <div className="w-full max-w-6xl mx-auto">
-        <span className="font-mono text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
+        <span className="font-sans text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
           {t.solutionEyebrow}
         </span>
         <h2 className="font-sans text-3xl md:text-5xl font-extrabold tracking-tight text-[#1A1A1A] max-w-4xl leading-tight">
@@ -153,7 +153,7 @@ export default function SolutionDiagram() {
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-4">
                       {/* Stack index */}
-                      <span className={`font-mono text-sm font-bold ${isActive ? "text-[#FF6B52]" : "text-[#B5B5B5]"}`}>
+                      <span className={`font-sans text-sm font-bold ${isActive ? "text-[#FF6B52]" : "text-[#B5B5B5]"}`}>
                         {language === "zh" ? `第 ${layer.index} 层` : `Level ${layer.index}`}
                       </span>
                       {/* Name */}
@@ -167,7 +167,7 @@ export default function SolutionDiagram() {
                 </button>
               );
             })}
-            <p className="font-mono text-[10px] text-[#B5B5B5] tracking-widest text-center mt-3 uppercase">
+            <p className="font-sans text-[10px] text-[#B5B5B5] tracking-widest text-center mt-3 uppercase">
               {t.clickStackPrompt}
             </p>
           </div>
@@ -178,10 +178,10 @@ export default function SolutionDiagram() {
             {/* Context Header */}
             <div>
               <div className="flex items-center gap-2 mb-4 border-b border-gray-100 pb-4">
-                <span className="font-mono text-xs uppercase tracking-widest bg-black text-white px-2 py-0.5 font-bold">
+                <span className="font-sans text-xs uppercase tracking-widest bg-black text-white px-2 py-0.5 font-bold">
                   L{activeLayer}
                 </span>
-                <span className="font-mono text-xs text-[#B5B5B5]">
+                <span className="font-sans text-xs text-[#B5B5B5]">
                   {layers[4 - activeLayer].shortDesc}
                 </span>
               </div>
@@ -206,13 +206,13 @@ export default function SolutionDiagram() {
 
             {/* Simulated Live Block Interactive Mechanics Window */}
             <div className="mt-8 border-t border-gray-100 pt-6">
-              <span className="font-mono text-[9px] uppercase tracking-widest text-[#B5B5B5] block mb-3 font-semibold">
+              <span className="font-sans text-[9px] uppercase tracking-widest text-[#B5B5B5] block mb-3 font-semibold">
                 {t.interactiveSimulator}
               </span>
 
               {/* Level 0: Web */}
               {activeLayer === 0 && (
-                <div className="bg-[#1A1A1A] p-4 text-[#CCCCCC] font-mono text-xs border border-gray-800 rounded-lg">
+                <div className="bg-[#1A1A1A] p-4 text-[#CCCCCC] font-sans text-xs border border-gray-800 rounded-lg">
                   <div className="flex gap-2 text-gray-500 mb-2 border-b border-gray-800 pb-2 text-[10px]">
                     <Terminal className="w-3.5 h-3.5 text-[#FF6B52]" />
                     <span>{t.browserPlatform}</span>
@@ -236,13 +236,13 @@ export default function SolutionDiagram() {
               {activeLayer === 1 && (
                 <div className="bg-white border border-gray-200 p-4 rounded-lg shadow-sm">
                   <div className="flex gap-2 justify-end mb-3 border-b border-gray-100 pb-2">
-                    <button onClick={() => addBlock("text")} className="font-mono text-[10px] border border-gray-200 px-2 py-1 flex items-center gap-1 hover:border-black cursor-pointer text-[#1A1A1A]">
+                    <button onClick={() => addBlock("text")} className="font-sans text-[10px] border border-gray-200 px-2 py-1 flex items-center gap-1 hover:border-black cursor-pointer text-[#1A1A1A]">
                       <Plus className="w-3 h-3 text-[#FF6B52]" /> {t.addTextBlock}
                     </button>
-                    <button onClick={() => addBlock("todo")} className="font-mono text-[10px] border border-gray-200 px-2 py-1 flex items-center gap-1 hover:border-black cursor-pointer text-[#1A1A1A]">
+                    <button onClick={() => addBlock("todo")} className="font-sans text-[10px] border border-gray-200 px-2 py-1 flex items-center gap-1 hover:border-black cursor-pointer text-[#1A1A1A]">
                       <Plus className="w-3 h-3 text-[#FF6B52]" /> {t.addTodoList}
                     </button>
-                    <button onClick={() => addBlock("header")} className="font-mono text-[10px] border border-gray-200 px-2 py-1 flex items-center gap-1 hover:border-black cursor-pointer text-[#1A1A1A]">
+                    <button onClick={() => addBlock("header")} className="font-sans text-[10px] border border-gray-200 px-2 py-1 flex items-center gap-1 hover:border-black cursor-pointer text-[#1A1A1A]">
                       <Plus className="w-3 h-3 text-[#FF6B52]" /> {t.addHeaderBlock}
                     </button>
                   </div>
@@ -289,10 +289,10 @@ export default function SolutionDiagram() {
               {activeLayer === 2 && (
                 <div className="bg-white border border-gray-200 p-4 rounded-lg shadow-sm">
                   <div className="flex justify-between items-center mb-3">
-                    <span className="font-mono text-[9px] uppercase tracking-wider text-gray-400 font-bold">
+                    <span className="font-sans text-[9px] uppercase tracking-wider text-gray-400 font-bold">
                       PROMPT_DB: CLIENT_RECORDS
                     </span>
-                    <button onClick={addRow} className="font-mono text-[9px] uppercase border border-black px-2 py-0.5 hover:bg-black hover:text-white transition-colors cursor-pointer text-[#1A1A1A]">
+                    <button onClick={addRow} className="font-sans text-[9px] uppercase border border-black px-2 py-0.5 hover:bg-black hover:text-white transition-colors cursor-pointer text-[#1A1A1A]">
                       {t.addRowDesc}
                     </button>
                   </div>
@@ -300,7 +300,7 @@ export default function SolutionDiagram() {
                   <div className="overflow-x-auto">
                     <table className="w-full text-left text-xs border-collapse">
                       <thead>
-                        <tr className="border-b border-gray-200 text-gray-400 font-mono text-[10px]">
+                        <tr className="border-b border-gray-200 text-gray-400 font-sans text-[10px]">
                           <th className="pb-1.5 font-medium">{language === 'zh' ? '客户伙伴' : 'Client Partner'}</th>
                           <th className="pb-1.5 font-medium">{language === 'zh' ? '状态' : 'Status'}</th>
                           <th className="pb-1.5 font-medium">{language === 'zh' ? '责任人' : 'Responsible Lead'}</th>
@@ -312,7 +312,7 @@ export default function SolutionDiagram() {
                           <tr key={row.id} className="border-b border-gray-100 last:border-none hover:bg-gray-50">
                             <td className="py-2 text-[#1A1A1A] font-medium">{language === "zh" ? row.clientZh : row.clientEn}</td>
                             <td className="py-2">
-                              <span className={`px-1.5 py-0.5 text-[9px] font-mono leading-none rounded ${
+                              <span className={`px-1.5 py-0.5 text-[9px] font-sans leading-none rounded ${
                                 row.statusEn === "Active" ? "bg-emerald-50 text-emerald-600 border border-emerald-200" :
                                 row.statusEn === "Review" ? "bg-amber-50 text-amber-600 border border-amber-200" :
                                 "bg-gray-100 text-gray-600 border border-gray-200"
@@ -321,7 +321,7 @@ export default function SolutionDiagram() {
                               </span>
                             </td>
                             <td className="py-2 text-[#555555]">{language === "zh" ? row.leadZh : row.leadEn}</td>
-                            <td className="py-2 text-[#1A1A1A] font-mono text-right">{row.budget}</td>
+                            <td className="py-2 text-[#1A1A1A] font-sans text-right">{row.budget}</td>
                           </tr>
                         ))}
                       </tbody>
@@ -336,12 +336,12 @@ export default function SolutionDiagram() {
                   <div className="grid grid-cols-3 gap-4 items-center relative z-10">
                     <div className="bg-white border border-gray-200 p-2.5 rounded text-center">
                       <span className="font-sans text-[11px] font-bold block text-black">{language === 'zh' ? '文档看板' : 'Doc Board'}</span>
-                      <span className="font-mono text-[8px] text-[#CCCCCC]">{language === 'zh' ? '维基与富背景' : 'Wikis & Context'}</span>
+                      <span className="font-sans text-[8px] text-[#CCCCCC]">{language === 'zh' ? '维基与富背景' : 'Wikis & Context'}</span>
                     </div>
 
                     <div className="flex flex-col items-center justify-center">
                       <div className="w-full h-px bg-dashed border-t border-dashed border-gray-300 relative">
-                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#FF6B52] text-white text-[8px] font-bold px-1 py-0.5 font-mono uppercase rounded whitespace-nowrap">
+                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#FF6B52] text-white text-[8px] font-bold px-1 py-0.5 font-sans uppercase rounded whitespace-nowrap">
                           {t.syncBlock}
                         </div>
                       </div>
@@ -349,12 +349,12 @@ export default function SolutionDiagram() {
 
                     <div className="bg-white border border-gray-200 p-2.5 rounded text-center">
                       <span className="font-sans text-[11px] font-bold block text-black">{language === 'zh' ? '任务大表' : 'Action Table'}</span>
-                      <span className="font-mono text-[8px] text-[#CCCCCC]">{language === 'zh' ? '状态与多维列' : 'State & Columns'}</span>
+                      <span className="font-sans text-[8px] text-[#CCCCCC]">{language === 'zh' ? '状态与多维列' : 'State & Columns'}</span>
                     </div>
                   </div>
 
                   <div className="mt-4 text-center">
-                    <p className="font-mono text-[10px] text-gray-500">
+                    <p className="font-sans text-[10px] text-gray-500">
                       {t.notesLinking}
                     </p>
                   </div>
@@ -365,27 +365,27 @@ export default function SolutionDiagram() {
               {activeLayer === 4 && (
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div className="border border-gray-200 bg-white p-3 hover:border-[#FF6B52] transition-colors text-center group cursor-pointer">
-                    <span className="font-mono text-[9px] uppercase tracking-wider text-gray-400 block mb-1">
+                    <span className="font-sans text-[9px] uppercase tracking-wider text-gray-400 block mb-1">
                       {language === 'zh' ? '企业知识库' : 'KNOWLEDGE BASE'}
                     </span>
                     <h5 className="font-sans text-[11px] font-extrabold text-black">{language === 'zh' ? '多功能维基预设' : 'User Wiki Template'}</h5>
-                    <div className="text-[#FF6B52] font-mono text-xs font-bold mt-2">{language === 'zh' ? '免费' : 'FREE'}</div>
+                    <div className="text-[#FF6B52] font-sans text-xs font-bold mt-2">{language === 'zh' ? '免费' : 'FREE'}</div>
                   </div>
                   
                   <div className="border border-gray-200 bg-white p-3 hover:border-[#FF6B52] transition-colors text-center group cursor-pointer">
-                    <span className="font-mono text-[9px] uppercase tracking-wider text-gray-400 block mb-1">
+                    <span className="font-sans text-[9px] uppercase tracking-wider text-gray-400 block mb-1">
                       {language === 'zh' ? '敏捷开发管理' : 'PROJECT MANAGEMENT'}
                     </span>
                     <h5 className="font-sans text-[11px] font-extrabold text-black">{language === 'zh' ? '甘特看板交互部件' : 'Kanban Board Widget'}</h5>
-                    <div className="text-[#FF6B52] font-mono text-xs font-bold mt-2">$2.00</div>
+                    <div className="text-[#FF6B52] font-sans text-xs font-bold mt-2">$2.00</div>
                   </div>
 
                   <div className="border border-gray-200 bg-white p-3 hover:border-[#FF6B52] transition-colors text-center group cursor-pointer">
-                    <span className="font-mono text-[9px] uppercase tracking-wider text-gray-400 block mb-1">
+                    <span className="font-sans text-[9px] uppercase tracking-wider text-gray-400 block mb-1">
                       {language === 'zh' ? '账单分析工具' : 'ANALYTICS UTILITY'}
                     </span>
                     <h5 className="font-sans text-[11px] font-extrabold text-black">{language === 'zh' ? '多维财务记账 Block' : 'Financial ledger Block'}</h5>
-                    <div className="text-[#FF6B52] font-mono text-xs font-bold mt-2">$1.00</div>
+                    <div className="text-[#FF6B52] font-sans text-xs font-bold mt-2">$1.00</div>
                   </div>
                 </div>
               )}

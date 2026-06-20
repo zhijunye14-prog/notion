@@ -59,7 +59,7 @@ export default function Problem() {
     <section id="problem" className="slide-section py-24 px-6 md:px-16 lg:px-24 bg-white border-t border-gray-100 flex flex-col justify-between">
       {/* Slide Eyebrow Headers styling matches a clean slide deck */}
       <div className="w-full max-w-6xl mx-auto">
-        <span className="font-mono text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
+        <span className="font-sans text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
           {t.problemEyebrow}
         </span>
         <h2 className="font-sans text-3xl md:text-5xl font-extrabold tracking-tight text-[#FF6B52] max-w-4xl leading-tight">
@@ -78,7 +78,7 @@ export default function Problem() {
           <div className="flex bg-gray-50 p-1 border border-gray-200 inline-flex rounded-[4px] select-none mb-4 animate-fade-in">
             <button
               onClick={() => { setActiveWorkflow("standard"); setDataFlowStep(0); }}
-              className={`px-4 py-2 font-mono text-xs cursor-pointer rounded-[2px] transition-all ${
+              className={`px-4 py-2 font-sans text-xs cursor-pointer rounded-[2px] transition-all ${
                 activeWorkflow === "standard"
                   ? "bg-white text-black border border-gray-200 font-semibold"
                   : "text-[#B5B5B5] hover:text-black"
@@ -88,7 +88,7 @@ export default function Problem() {
             </button>
             <button
               onClick={() => { setActiveWorkflow("notion"); setDataFlowStep(0); }}
-              className={`px-4 py-2 font-mono text-xs cursor-pointer rounded-[2px] transition-all ${
+              className={`px-4 py-2 font-sans text-xs cursor-pointer rounded-[2px] transition-all ${
                 activeWorkflow === "notion"
                   ? "bg-[#FF6B52]/15 text-[#FF6B52] border border-[#FF6B52]/20 font-semibold"
                   : "text-[#B5B5B5] hover:text-black"
@@ -102,7 +102,7 @@ export default function Problem() {
             {activeWorkflow === "standard" ? (
               <>
                 <div>
-                  <div className="flex items-center gap-1.5 font-mono text-[10px] text-[#FF6B52] uppercase tracking-widest mb-3">
+                  <div className="flex items-center gap-1.5 font-sans text-[10px] text-[#FF6B52] uppercase tracking-widest mb-3">
                     <AlertTriangle className="w-3.5 h-3.5" />
                     <span>{t.multiAppTrap}</span>
                   </div>
@@ -110,7 +110,7 @@ export default function Problem() {
                   <h4 className="font-sans text-lg font-bold text-[#1A1A1A]">
                     {workflowSteps[dataFlowStep].title}
                   </h4>
-                  <p className="font-mono text-xs text-[#B5B5B5] mt-1">
+                  <p className="font-sans text-xs text-[#B5B5B5] mt-1">
                     {t.systemHub}: <span className="text-[#1A1A1A] font-semibold">{workflowSteps[dataFlowStep].app}</span>
                   </p>
                   <p className="font-sans text-sm text-[#555555] mt-3 leading-relaxed">
@@ -141,7 +141,7 @@ export default function Problem() {
                   })}
                 </div>
 
-                <div className="border-t border-gray-100 pt-4 flex justify-between items-center text-[11px] font-mono text-[#CCCCCC]">
+                <div className="border-t border-gray-100 pt-4 flex justify-between items-center text-[11px] font-sans text-[#CCCCCC]">
                   <span>{t.workTrapped}</span>
                   <button
                     onClick={() => setDataFlowStep((prev) => (prev + 1) % workflowSteps.length)}
@@ -155,7 +155,7 @@ export default function Problem() {
             ) : (
               <div className="flex flex-col justify-between h-full flex-1">
                 <div>
-                  <div className="flex items-center gap-1.5 font-mono text-[10px] text-[#FF6B52] uppercase tracking-widest mb-3">
+                  <div className="flex items-center gap-1.5 font-sans text-[10px] text-[#FF6B52] uppercase tracking-widest mb-3">
                     <Sparkles className="w-3.5 h-3.5" />
                     <span>{t.unifiedWorkspace}</span>
                   </div>
@@ -166,7 +166,7 @@ export default function Problem() {
                   <p className="font-sans text-sm text-[#555555] mt-4 leading-relaxed space-y-3">
                     <span>
                       {t.advantageBody1}
-                      <strong className="text-[#FF6B52] font-semibold font-mono text-xs border border-[#FF6B52]/20 bg-[#FF6B52]/5 px-1 py-0.5 rounded">{t.sameCanvas}</strong>
+                      <strong className="text-[#FF6B52] font-semibold font-sans text-xs border border-[#FF6B52]/20 bg-[#FF6B52]/5 px-1 py-0.5 rounded">{t.sameCanvas}</strong>
                       {t.advantageBody2}
                     </span>
                   </p>
@@ -180,10 +180,10 @@ export default function Problem() {
                       </div>
                       <div>
                         <div className="font-sans text-xs font-bold text-[#1A1A1A]">{t.advantageTitle}</div>
-                        <div className="font-mono text-[10px] text-gray-500">{t.advantageSub}</div>
+                        <div className="font-sans text-[10px] text-gray-500">{t.advantageSub}</div>
                       </div>
                     </div>
-                    <span className="font-mono text-[10px] uppercase text-[#FF6B52] font-bold">{t.velocity100x}</span>
+                    <span className="font-sans text-[10px] uppercase text-[#FF6B52] font-bold">{t.velocity100x}</span>
                   </div>
                 </div>
               </div>
@@ -194,7 +194,7 @@ export default function Problem() {
         {/* Right Column: Static bullet descriptors matching original slides */}
         <div className="lg:col-span-5 space-y-8 lg:pl-6">
           <div className="space-y-2">
-            <span className="font-mono text-[10px] text-[#CCCCCC] tracking-widest uppercase block">
+            <span className="font-sans text-[10px] text-[#CCCCCC] tracking-widest uppercase block">
               {language === "zh" ? "痛点透视" : "THE PAIN POINT"}
             </span>
             <h3 className="font-sans text-2xl font-bold text-black tracking-tight leading-snug">
@@ -208,7 +208,7 @@ export default function Problem() {
 
           <div className="space-y-6">
             <div className="flex gap-4">
-              <span className="font-mono text-base font-bold text-[#FF6B52] border-r border-[#FF6B52]/30 pr-3 h-fit">01</span>
+              <span className="font-sans text-base font-bold text-[#FF6B52] border-r border-[#FF6B52]/30 pr-3 h-fit">01</span>
               <div>
                 <h5 className="font-sans text-sm font-bold text-black uppercase tracking-wide">{t.staticDocsTitle}</h5>
                 <p className="font-sans text-xs text-[#555555] mt-1 leading-relaxed">
@@ -218,7 +218,7 @@ export default function Problem() {
             </div>
 
             <div className="flex gap-4">
-              <span className="font-mono text-base font-bold text-[#FF6B52] border-r border-[#FF6B52]/30 pr-3 h-fit">02</span>
+              <span className="font-sans text-base font-bold text-[#FF6B52] border-r border-[#FF6B52]/30 pr-3 h-fit">02</span>
               <div>
                 <h5 className="font-sans text-sm font-bold text-black uppercase tracking-wide">{t.fragmentedToolsTitle}</h5>
                 <p className="font-sans text-xs text-[#555555] mt-1 leading-relaxed">
@@ -228,7 +228,7 @@ export default function Problem() {
             </div>
 
             <div className="flex gap-4">
-              <span className="font-mono text-base font-bold text-[#FF6B52] border-r border-[#FF6B52]/30 pr-3 h-fit">03</span>
+              <span className="font-sans text-base font-bold text-[#FF6B52] border-r border-[#FF6B52]/30 pr-3 h-fit">03</span>
               <div>
                 <h5 className="font-sans text-sm font-bold text-black uppercase tracking-wide">{t.noCustomizationTitle}</h5>
                 <p className="font-sans text-xs text-[#555555] mt-1 leading-relaxed">

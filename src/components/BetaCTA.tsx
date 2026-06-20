@@ -20,7 +20,7 @@ export default function BetaCTA() {
       
       {/* Top CTA area */}
       <div className="max-w-4xl mx-auto w-full text-center space-y-10 my-auto">
-        <span className="font-mono text-xs font-bold text-[#B5B5B5] tracking-widest block uppercase">
+        <span className="font-sans text-xs font-bold text-[#B5B5B5] tracking-widest block uppercase">
           {t.ctaEyebrow}
         </span>
         
@@ -50,7 +50,7 @@ export default function BetaCTA() {
             
             <button
               type="submit"
-              className="bg-[#FF6B52] cursor-pointer text-white px-8 py-3.5 text-xs font-mono font-bold uppercase tracking-wider hover:bg-[#ff5538] transition-colors shadow-none rounded-none"
+              className="bg-[#FF6B52] cursor-pointer text-white px-8 py-3.5 text-xs font-sans font-bold uppercase tracking-wider hover:bg-[#ff5538] transition-colors shadow-none rounded-none"
             >
               {t.requestBetaInvBtn}
             </button>
@@ -60,14 +60,14 @@ export default function BetaCTA() {
             <CheckCircle className="w-5 h-5 text-green-600 shrink-0" />
             <div className="text-left">
               <span className="font-sans text-xs font-bold text-green-800 block">{t.submitFormSuccess}</span>
-              <span className="font-mono text-[10px] text-green-600">{t.submitFormSuccessSub}</span>
+              <span className="font-sans text-[10px] text-green-600">{t.submitFormSuccessSub}</span>
             </div>
           </div>
         )}
       </div>
 
       {/* Footer Area with pitch details */}
-      <div className="max-w-6xl mx-auto w-full border-t border-gray-100 pt-12 mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-end text-[11px] font-mono text-[#B5B5B5] leading-relaxed">
+      <div className="max-w-6xl mx-auto w-full border-t border-gray-100 pt-12 mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-end text-[11px] font-sans text-[#B5B5B5] leading-relaxed">
         
         {/* Left Column */}
         <div className="space-y-3">
@@ -83,7 +83,7 @@ export default function BetaCTA() {
         </div>
 
         {/* Right Column */}
-        <div className="space-y-3 text-left md:text-right font-mono">
+        <div className="space-y-3 text-left md:text-right font-sans">
           <div className="flex md:justify-end gap-1.5 items-center">
             <MapPin className="w-3 h-3 text-gray-300" />
             <span>{t.missionDistrict}</span>

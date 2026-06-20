@@ -11,7 +11,7 @@ export default function ProcessWorkflows() {
   return (
     <section id="workflows" className="slide-section py-24 px-6 md:px-16 lg:px-24 bg-white border-t border-gray-100 flex flex-col justify-center select-none">
       <div className="w-full max-w-6xl mx-auto">
-        <span className="font-mono text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
+        <span className="font-sans text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
           {t.workflowEyebrow}
         </span>
         <h2 className="font-sans text-3xl md:text-5xl font-extrabold tracking-tight text-[#1A1A1A] max-w-4xl leading-tight">
@@ -22,7 +22,7 @@ export default function ProcessWorkflows() {
         </p>
 
         {/* Tab selection */}
-        <div className="flex border-b border-gray-200 mt-12 mb-8 text-xs font-mono">
+        <div className="flex border-b border-gray-200 mt-12 mb-8 text-xs font-sans">
           <button
             onClick={() => setWorkflowTab("design")}
             className={`pb-4 px-6 relative cursor-pointer border-b-2 hover:text-black font-semibold uppercase tracking-wider ${
@@ -58,12 +58,12 @@ export default function ProcessWorkflows() {
               
               {/* Today's painful design loop */}
               <div>
-                <span className="font-mono text-[9px] text-[#FF6B52] font-bold uppercase tracking-widest block mb-4">
+                <span className="font-sans text-[9px] text-[#FF6B52] font-bold uppercase tracking-widest block mb-4">
                   {t.painfulWorkflow}
                 </span>
                 
                 <div className="bg-[#FAF9F8] border border-gray-100 p-8 h-72 flex flex-col justify-center items-center relative overflow-hidden rounded-[2px]">
-                  <div className="relative w-full max-w-sm flex flex-col justify-between h-full py-4 font-mono text-xs text-gray-500">
+                  <div className="relative w-full max-w-sm flex flex-col justify-between h-full py-4 font-sans text-xs text-gray-500">
                     
                     {/* Top Row: Designers */}
                     <div className="flex justify-center">
@@ -112,12 +112,12 @@ export default function ProcessWorkflows() {
 
               {/* Notion single environment alternative */}
               <div>
-                <span className="font-mono text-[9px] text-[#FF6B52] font-bold uppercase tracking-widest block mb-4">
+                <span className="font-sans text-[9px] text-[#FF6B52] font-bold uppercase tracking-widest block mb-4">
                   {t.oneEnvNoDevs}
                 </span>
 
                 <div className="bg-white border border-dashed border-[#FF6B52]/40 p-8 h-72 flex flex-col justify-center items-center relative overflow-hidden rounded-[2px]">
-                  <div className="relative w-full max-w-sm flex flex-col justify-between h-full py-4 font-mono text-xs text-gray-500">
+                  <div className="relative w-full max-w-sm flex flex-col justify-between h-full py-4 font-sans text-xs text-gray-500">
                     
                     {/* Designers top */}
                     <div className="flex justify-center">
@@ -160,7 +160,7 @@ export default function ProcessWorkflows() {
           {workflowTab === "economy" && (
             <div className="flex-grow flex flex-col justify-between h-full">
               <div>
-                <span className="font-mono text-[9px] text-gray-400 font-bold uppercase tracking-widest block mb-2">
+                <span className="font-sans text-[9px] text-gray-400 font-bold uppercase tracking-widest block mb-2">
                   {t.marketEconomyTitle}
                 </span>
                 <h4 className="font-sans text-xl font-bold text-black max-w-2xl">
@@ -169,20 +169,20 @@ export default function ProcessWorkflows() {
                 
                 <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 mt-8 items-center text-center">
                   <div className="border border-gray-100 p-6 bg-gray-50/50 rounded-[4px]">
-                    <span className="font-mono text-xs text-gray-400 uppercase tracking-wider block">{t.endUserPays}</span>
-                    <strong className="block text-3xl font-extrabold text-black font-mono my-2">$5</strong>
+                    <span className="font-sans text-xs text-gray-400 uppercase tracking-wider block">{t.endUserPays}</span>
+                    <strong className="block text-3xl font-extrabold text-black font-sans my-2">$5</strong>
                     <p className="font-sans text-[11px] text-gray-400">{t.endUserPaysDesc}</p>
                   </div>
                   
-                  <div className="text-[#FF6B52] font-semibold font-mono text-xs">
+                  <div className="text-[#FF6B52] font-semibold font-sans text-xs">
                     {t.tracksUsage}
                     <div className="h-px w-12 bg-[#FF6B52]/30 mx-auto my-2 hidden sm:block"></div>
                     →
                   </div>
 
                   <div className="border border-[#FF6B52]/20 p-6 bg-[#FF6B52]/5 rounded sm:col-span-2 rounded-[4px]">
-                    <span className="font-mono text-xs text-[#FF6B52] uppercase tracking-wider block">{t.distributingRevenue}</span>
-                    <div className="grid grid-cols-3 gap-2 mt-4 text-xs font-mono">
+                    <span className="font-sans text-xs text-[#FF6B52] uppercase tracking-wider block">{t.distributingRevenue}</span>
+                    <div className="grid grid-cols-3 gap-2 mt-4 text-xs font-sans">
                       <div className="bg-white border p-2 rounded-[2px]">
                         <div className="font-bold text-black">$2</div>
                         <div className="text-[9px] text-gray-400">{t.tasksBuild}</div>
@@ -212,7 +212,7 @@ export default function ProcessWorkflows() {
           {workflowTab === "roadmap" && (
             <div className="flex-grow flex flex-col justify-between h-full">
               <div>
-                <span className="font-mono text-[9px] text-gray-400 font-bold uppercase tracking-widest block mb-2">
+                <span className="font-sans text-[9px] text-gray-400 font-bold uppercase tracking-widest block mb-2">
                   {t.roadmap18moTitle}
                 </span>
                 
@@ -223,31 +223,31 @@ export default function ProcessWorkflows() {
                   
                   <div className="grid grid-cols-4 gap-4 relative z-10 select-none">
                     <div className="bg-white border border-gray-200 p-4 rounded text-center group hover:border-[#FF6B52] transition-colors rounded-[3px]">
-                      <span className="font-mono text-[10px] text-gray-400 font-bold block mb-1">{t.month0}</span>
+                      <span className="font-sans text-[10px] text-gray-400 font-bold block mb-1">{t.month0}</span>
                       <h5 className="font-sans text-xs font-bold text-black">{t.month0Title}</h5>
                       <span className="w-1.5 h-1.5 rounded-full bg-black block mx-auto my-3 group-hover:bg-[#FF6B52]"></span>
                       <p className="font-sans text-[9px] text-gray-400">{t.month0Desc}</p>
                     </div>
 
                     <div className="bg-white border border-gray-200 p-4 rounded text-center group hover:border-[#FF6B52] transition-colors rounded-[3px]">
-                      <span className="font-mono text-[10px] text-gray-400 font-bold block mb-1">{t.month1}</span>
+                      <span className="font-sans text-[10px] text-gray-400 font-bold block mb-1">{t.month1}</span>
                       <h5 className="font-sans text-xs font-bold text-black">{t.month1Title}</h5>
                       <span className="w-1.5 h-1.5 rounded-full bg-black block mx-auto my-3 group-hover:bg-[#FF6B52]"></span>
                       <p className="font-sans text-[9px] text-gray-400">{t.month1Desc}</p>
                     </div>
 
                     <div className="bg-white border border-[#FF6B52] p-4 rounded text-center group relative shadow-[-2px_2px_0px_0px_rgba(255,107,82,1)] rounded-[3px]">
-                      <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#FF6B52] text-white text-[8px] font-mono font-bold px-1.5 py-0.5 rounded uppercase font-bold text-[7px] tracking-wide whitespace-nowrap">
+                      <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#FF6B52] text-white text-[8px] font-sans font-bold px-1.5 py-0.5 rounded uppercase font-bold text-[7px] tracking-wide whitespace-nowrap">
                         {t.betaMilestone}
                       </span>
-                      <span className="font-mono text-[10px] text-[#FF6B52] font-bold block mb-1">{t.month2}</span>
+                      <span className="font-sans text-[10px] text-[#FF6B52] font-bold block mb-1">{t.month2}</span>
                       <h5 className="font-sans text-xs font-bold text-black">{t.month2Title}</h5>
                       <span className="w-1.5 h-1.5 rounded-full bg-[#FF6B52] block mx-auto my-3"></span>
                       <p className="font-sans text-[9px] text-[#FF6B52] font-bold">{t.month2Desc}</p>
                     </div>
 
                     <div className="bg-white border border-gray-200 p-4 rounded text-center group hover:border-[#FF6B52] transition-colors rounded-[3px]">
-                      <span className="font-mono text-[10px] text-gray-400 font-bold block mb-1">{t.month3}</span>
+                      <span className="font-sans text-[10px] text-gray-400 font-bold block mb-1">{t.month3}</span>
                       <h5 className="font-sans text-xs font-bold text-black">{t.month3Title}</h5>
                       <span className="w-1.5 h-1.5 rounded-full bg-black block mx-auto my-3 group-hover:bg-[#FF6B52]"></span>
                       <p className="font-sans text-[9px] text-gray-400">{t.month3Desc}</p>
@@ -256,7 +256,7 @@ export default function ProcessWorkflows() {
                 </div>
               </div>
 
-              <div className="mt-12 flex flex-col sm:flex-row justify-between items-start sm:items-center border-t border-gray-100 pt-6 gap-4 text-xs font-mono text-[#B5B5B5]">
+              <div className="mt-12 flex flex-col sm:flex-row justify-between items-start sm:items-center border-t border-gray-100 pt-6 gap-4 text-xs font-sans text-[#B5B5B5]">
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#FF6B52]"></span>
                   <span>{t.buildingToward}</span>

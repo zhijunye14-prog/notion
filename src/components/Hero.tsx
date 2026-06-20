@@ -16,12 +16,12 @@ export default function Hero() {
           <span className="font-sans text-3xl font-extrabold tracking-tight text-[#FF6B52]">
             {t.notion}
           </span>
-          <span className="font-mono text-[10px] uppercase text-[#B5B5B5] tracking-widest border border-gray-200 px-1.5 py-0.5 rounded">
+          <span className="font-sans text-[10px] uppercase text-[#B5B5B5] tracking-widest border border-gray-200 px-1.5 py-0.5 rounded">
             {t.preSeedPitch}
           </span>
           
           {/* Flat Minimalist Language Selector with globe icon */}
-          <div className="inline-flex items-center gap-1.5 ml-2 bg-gray-50 border border-gray-200 rounded px-2 py-1 text-[11px] font-mono">
+          <div className="inline-flex items-center gap-1.5 ml-2 bg-gray-50 border border-gray-200 rounded px-2 py-1 text-[11px] font-sans">
             <Globe className="w-3.5 h-3.5 text-gray-400" />
             <button
               onClick={() => setLanguage("en")}
@@ -38,7 +38,7 @@ export default function Hero() {
             </button>
           </div>
         </div>
-        <div className="font-mono text-xs text-[#B5B5B5] space-y-1 text-left sm:text-right">
+        <div className="font-sans text-xs text-[#B5B5B5] space-y-1 text-left sm:text-right">
           <div className="flex items-center sm:justify-end gap-1.5">
             <Calendar className="w-3.5 h-3.5" />
             <span>{t.march2013}</span>
@@ -70,7 +70,7 @@ export default function Hero() {
             />
           </div>
           {/* Caption */}
-          <span className="absolute -bottom-8 font-mono text-[9px] text-[#CCCCCC] tracking-widest uppercase text-center w-full">
+          <span className="absolute -bottom-8 font-sans text-[9px] text-[#CCCCCC] tracking-widest uppercase text-center w-full">
             {t.fig1Caption}
           </span>
         </div>
@@ -90,7 +90,7 @@ export default function Hero() {
             </p>
           </div>
 
-          <div className="pt-2 flex flex-wrap justify-center md:justify-start gap-4 text-xs font-mono text-[#CCCCCC]">
+          <div className="pt-2 flex flex-wrap justify-center md:justify-start gap-4 text-xs font-sans text-[#CCCCCC]">
             <a href="mailto:ivan.h.zhao@gmail.com" className="flex items-center gap-1.5 hover:text-[#FF6B52] transition-colors">
               <Mail className="w-3.5 h-3.5" /> ivan.h.zhao@gmail.com
             </a>
@@ -103,7 +103,7 @@ export default function Hero() {
       </div>
 
       {/* Hero Footer */}
-      <div className="flex flex-col sm:flex-row justify-between items-center gap-4 max-w-6xl mx-auto w-full pt-6 border-t border-gray-50 text-[11px] font-mono text-[#B5B5B5] tracking-wide">
+      <div className="flex flex-col sm:flex-row justify-between items-center gap-4 max-w-6xl mx-auto w-full pt-6 border-t border-gray-50 text-[11px] font-sans text-[#B5B5B5] tracking-wide">
         <span className="text-[#FF6B52] font-semibold animate-pulse">{t.scrollDown}</span>
         <button 
           onClick={() => goToSection("problem")}

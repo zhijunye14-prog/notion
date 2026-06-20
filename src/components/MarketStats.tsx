@@ -67,7 +67,7 @@ export default function MarketStats() {
   return (
     <section id="markets" className="slide-section py-24 px-6 md:px-16 lg:px-24 bg-white border-t border-gray-100 flex flex-col justify-center">
       <div className="w-full max-w-6xl mx-auto">
-        <span className="font-mono text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
+        <span className="font-sans text-xs font-bold text-[#B5B5B5] tracking-widest block mb-4 uppercase">
           {t.marketEyebrow}
         </span>
         <h2 className="font-sans text-3xl md:text-5xl font-extrabold tracking-tight text-[#1A1A1A] max-w-4xl leading-tight">
@@ -81,7 +81,7 @@ export default function MarketStats() {
           
           {/* Left Column: Visual Audience Scale (Icon Grid) */}
           <div className="lg:col-span-6 bg-[#FCFCFC] border border-gray-200 p-8 rounded-lg">
-            <span className="font-mono text-[10px] text-gray-400 font-bold uppercase tracking-widest block mb-4">
+            <span className="font-sans text-[10px] text-gray-400 font-bold uppercase tracking-widest block mb-4">
               {t.audienceComposition}
             </span>
 
@@ -97,7 +97,7 @@ export default function MarketStats() {
                 <div className="w-3 h-3 rounded-full bg-[#FF6B52]"></div>
                 <div>
                   <div className="font-sans text-xs font-bold text-[#FF6B52]">{t.devCountText}</div>
-                  <div className="font-mono text-[9px] text-gray-400">{t.devSubText}</div>
+                  <div className="font-sans text-[9px] text-gray-400">{t.devSubText}</div>
                 </div>
               </button>
 
@@ -111,7 +111,7 @@ export default function MarketStats() {
                 <div className="w-3 h-3 rounded-full bg-black"></div>
                 <div>
                   <div className="font-sans text-xs font-bold text-black">{t.knowledgeCountText}</div>
-                  <div className="font-mono text-[9px] text-gray-400">{t.knowledgeSubText}</div>
+                  <div className="font-sans text-[9px] text-gray-400">{t.knowledgeSubText}</div>
                 </div>
               </button>
 
@@ -125,7 +125,7 @@ export default function MarketStats() {
                 <div className="w-3 h-3 rounded-full bg-gray-300"></div>
                 <div>
                   <div className="font-sans text-xs font-bold text-gray-505 text-gray-500">{t.internetCountText}</div>
-                  <div className="font-mono text-[9px] text-gray-400">{t.internetSubText}</div>
+                  <div className="font-sans text-[9px] text-gray-400">{t.internetSubText}</div>
                 </div>
               </button>
             </div>
@@ -144,7 +144,7 @@ export default function MarketStats() {
               </div>
 
               {/* Grid outline markers */}
-              <div className="mt-6 flex justify-between items-center text-[10px] font-mono text-[#B5B5B5]">
+              <div className="mt-6 flex justify-between items-center text-[10px] font-sans text-[#B5B5B5]">
                 <span>{t.totalGridSegment}</span>
                 <span>{t.eachSymbol}</span>
               </div>
@@ -153,7 +153,7 @@ export default function MarketStats() {
 
           {/* Right Column: Markets Segment Slider / Table */}
           <div className="lg:col-span-6 space-y-6">
-            <span className="font-mono text-[10px] text-gray-400 font-bold uppercase tracking-widest block">
+            <span className="font-sans text-[10px] text-gray-400 font-bold uppercase tracking-widest block">
               {t.marketOppBreakdown}
             </span>
 
@@ -165,7 +165,7 @@ export default function MarketStats() {
                 >
                   <div className="flex justify-between items-baseline">
                     <div className="flex items-center gap-2">
-                      <span className="font-mono text-xs text-[#B5B5B5]">
+                      <span className="font-sans text-xs text-[#B5B5B5]">
                         {String(index + 1).padStart(2, "0")}
                       </span>
                       <h4 className="font-sans text-base font-extrabold text-[#1A1A1A]">
@@ -174,7 +174,7 @@ export default function MarketStats() {
                     </div>
 
                     <div className="text-right">
-                      <span className="font-mono text-sm font-extrabold text-black">
+                      <span className="font-sans text-sm font-extrabold text-black">
                         {segment.size}
                       </span>
                     </div>
@@ -182,7 +182,7 @@ export default function MarketStats() {
 
                   <div className="flex justify-between items-center mt-1.5 select-none pl-6 text-xs text-gray-500">
                     <p className="max-w-sm">{segment.description}</p>
-                    <span className={`font-mono text-[9px] uppercase tracking-wider px-1.5 py-0.5 font-bold rounded-[2px] ${
+                    <span className={`font-sans text-[9px] uppercase tracking-wider px-1.5 py-0.5 font-bold rounded-[2px] ${
                       segment.isHighlighted 
                         ? "text-[#FF6B52] bg-[#FF6B52]/5" 
                         : "text-[#B5B5B5] bg-gray-50"
@@ -195,7 +195,7 @@ export default function MarketStats() {
             </div>
 
             <div className="border border-[#FF6B52]/20 bg-[#FF6B52]/5 p-4 mt-6 rounded-[2px]">
-              <span className="font-mono text-[10px] font-bold text-[#FF6B52] uppercase block mb-1">
+              <span className="font-sans text-[10px] font-bold text-[#FF6B52] uppercase block mb-1">
                 {t.bottomLineTitle}
               </span>
               <p className="font-sans text-xs text-[#1A1A1A] leading-relaxed">
